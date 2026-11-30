@@ -1,135 +1,90 @@
 {
-  "generated_at": "2026-11-23T19:40:32.580431Z",
+  "generated_at": "2026-11-30T20:37:54.134728Z",
   "categories": [
+    {
+      "name": "Infantil y juvenil",
+      "weight": 0.2,
+      "items": [
+        {
+          "id": "nyt:9781665990837",
+          "title": "Dork Diaries",
+          "author": "Rachel Renée Russell",
+          "cover_url": "https://static01.nyt.com/bestsellers/images/9781665990837.jpg",
+          "subjects": [
+            "children’s & young adult series"
+          ],
+          "year": 2015,
+          "category": "Infantil y juvenil",
+          "synopsis_short": "Nikki Maxwell navigates the halls of…",
+          "synopsis_full": "Nikki Maxwell navigates the halls of middle school. (Ages 9 to 13)",
+          "source": "nyt",
+          "score": -0.0002
+        }
+      ]
+    },
     {
       "name": "Drama y literatura general",
       "weight": 0,
       "items": [
         {
-          "id": "nyt:9781668233795",
-          "title": "Mistletoe All The Way",
-          "author": "Lauren Blakely",
-          "cover_url": "https://static01.nyt.com/bestsellers/images/9781668233795.jpg",
-          "subjects": [
-            "paperback trade fiction"
-          ],
-          "year": 2026,
-          "category": "Drama y literatura general",
-          "synopsis_short": "A veterinarian who does not like…",
-          "synopsis_full": "A veterinarian who does not like Christmas returns to his hometown, where he connects with a holiday enthusiast.",
-          "source": "nyt",
-          "score": 0.0538
-        },
-        {
-          "id": "nyt:9781668069707",
-          "title": "Split Second",
-          "author": "Janet Evanovich",
-          "cover_url": "https://static01.nyt.com/bestsellers/images/9781668069707.jpg",
+          "id": "nyt:9781250431363",
+          "title": "Birth Of The Witch",
+          "author": "Nora Roberts",
+          "cover_url": "https://static01.nyt.com/bestsellers/images/9781250431363.jpg",
           "subjects": [
             "hardcover fiction"
           ],
           "year": 2026,
           "category": "Drama y literatura general",
-          "synopsis_short": "The 32nd book in the Stephanie…",
-          "synopsis_full": "The 32nd book in the Stephanie Plum series. Newly married, Stephanie needs to find a bond jumper and an invisible stalker.",
+          "synopsis_short": "Thirteen-year-old Neve McShane learns of her…",
+          "synopsis_full": "Thirteen-year-old Neve McShane learns of her magical heritage and is tasked with stopping a growing darkness.",
           "source": "nyt",
-          "score": 0.0504
+          "score": 0.0366
         },
         {
-          "id": "nyt:9781639736058",
-          "title": "Casa de llama y sombra",
-          "author": "Sarah J. Maas",
-          "cover_url": "https://static01.nyt.com/bestsellers/images/9781639736058.jpg",
+          "id": "nyt:9781538787274",
+          "title": "Quicksilver",
+          "author": "Callie Hart",
+          "cover_url": "https://static01.nyt.com/bestsellers/images/9781538787274.jpg",
           "subjects": [
             "paperback trade fiction"
           ],
           "year": 2024,
           "category": "Drama y literatura general",
-          "synopsis_short": "The third book in the Crescent…",
-          "synopsis_full": "The third book in the Crescent City series. Bryce wants to return home while Hunt is trapped in Asteri's dungeons.",
+          "synopsis_short": "Saeris is transported to a dangerous…",
+          "synopsis_full": "Saeris is transported to a dangerous land of ice and snow, where she must contend with a Fae warrior who has suspect agendas.",
           "source": "nyt",
-          "score": 0.0497
+          "score": 0.0324
         },
         {
-          "id": "nyt:9798256510701",
-          "title": "The Secrets Of Clarence Manor",
-          "author": "Devney Perry",
-          "cover_url": "https://static01.nyt.com/bestsellers/images/9798256510701.jpg",
+          "id": "nyt:9781464243684",
+          "title": "Christmas Staycation",
+          "author": "Meghan Quinn",
+          "cover_url": "https://static01.nyt.com/bestsellers/images/9781464243684.jpg",
           "subjects": [
             "paperback trade fiction"
           ],
           "year": 2026,
           "category": "Drama y literatura general",
-          "synopsis_short": "At Aston University, love forces secrets…",
-          "synopsis_full": "At Aston University, love forces secrets belonging to three women out into the open.",
+          "synopsis_short": "The third book in the \"How…",
+          "synopsis_full": "The third book in the \"How My Neighbor Stole Christmas\" series. Taran is caught between brothers this holiday season.",
           "source": "nyt",
-          "score": -0.0238
-        }
-      ]
-    },
-    {
-      "name": "No ficción",
-      "weight": 0,
-      "items": [
-        {
-          "id": "nyt:9798217059430",
-          "title": "The Last Leaf",
-          "author": "Willie Nelson with David Ritz and Mia Tangredi",
-          "cover_url": "https://static01.nyt.com/bestsellers/images/9798217059430.jpg",
-          "subjects": [
-            "hardcover nonfiction"
-          ],
-          "year": null,
-          "category": "No ficción",
-          "synopsis_short": "The country music icon gives insights…",
-          "synopsis_full": "The country music icon gives insights into his late-life creative output and how his decades-long marriage helped fuel it.",
-          "source": "nyt",
-          "score": 0.0029
+          "score": 0.0084
         },
         {
-          "id": "nyt:9781668239568",
-          "title": "Daddy Issues",
-          "author": "Sofia Franklyn",
-          "cover_url": "https://static01.nyt.com/bestsellers/images/9781668239568.jpg",
+          "id": "nyt:9781538780046",
+          "title": "A Married Little Christmas",
+          "author": "Abby Jimenez",
+          "cover_url": "https://static01.nyt.com/bestsellers/images/9781538780046.jpg",
           "subjects": [
-            "hardcover nonfiction"
+            "hardcover fiction"
           ],
           "year": 2026,
-          "category": "No ficción",
-          "synopsis_short": "A co-creator of the podcast “Call…",
-          "synopsis_full": "A co-creator of the podcast “Call Her Daddy” gives her account of the unraveling of a key relationship in her life and career.",
+          "category": "Drama y literatura general",
+          "synopsis_short": "A collection of three holiday novellas:…",
+          "synopsis_full": "A collection of three holiday novellas: “Sweater Weather,” “Stealing Christmas” and “Marry Little Christmas.”",
           "source": "nyt",
-          "score": 0.0012
-        },
-        {
-          "id": "nyt:9780593243671",
-          "title": "Ten Lives",
-          "author": "Mona Chalabi",
-          "cover_url": "https://static01.nyt.com/bestsellers/images/9780593243671.jpg",
-          "subjects": [
-            "hardcover nonfiction"
-          ],
-          "year": 2026,
-          "category": "No ficción",
-          "synopsis_short": "The Pulitzer Prize-winning journalist profiles 10…",
-          "synopsis_full": "The Pulitzer Prize-winning journalist profiles 10 people of different income levels and the impact that money has on them.",
-          "source": "nyt",
-          "score": -0.0008
-        },
-        {
-          "id": "nyt:9781668660652",
-          "title": "Wtf America?!",
-          "author": "Ben Meiselas, Brett Meiselas and Jordy Meiselas",
-          "cover_url": "https://static01.nyt.com/bestsellers/images/9781668660652.jpg",
-          "subjects": [
-            "audio nonfiction"
-          ],
-          "year": 2026,
-          "category": "No ficción",
-          "synopsis_short": "The founders of the independent news…",
-          "synopsis_full": "The founders of the independent news network MeidasTouch give their take on our current political and social climate. Read by the authors. 10 hours, 52 minutes unabridged.",
-          "source": "nyt",
-          "score": -0.0098
+          "score": -0.0228
         }
       ]
     },
@@ -138,64 +93,64 @@
       "weight": 0,
       "items": [
         {
-          "id": "nyt:9781638494812",
-          "title": "Dungeon Crawler Carl, Vol. 2",
-          "author": "Tevagah",
-          "cover_url": "https://static01.nyt.com/bestsellers/images/9781638494812.jpg",
+          "id": "nyt:9798217223138",
+          "title": "Is This A Plum?",
+          "author": "Dan Ojari and Finn Ojari",
+          "cover_url": "https://static01.nyt.com/bestsellers/images/9798217223138.jpg",
           "subjects": [
-            "graphic books and manga"
+            "children’s picture books"
           ],
-          "year": 2026,
+          "year": 2028,
           "category": "Otros",
-          "synopsis_short": "Difficult characters might make it tricky…",
-          "synopsis_full": "Difficult characters might make it tricky for Carl and Princess Donut to get to the second floor.",
+          "synopsis_short": "Images aren’t quite what they seem…",
+          "synopsis_full": "Images aren’t quite what they seem to be. (Ages 3 to 7)",
           "source": "nyt",
-          "score": 0.0012
+          "score": 0.0003
         },
         {
-          "id": "nyt:9798217035410",
-          "title": "Today We Are Cooking...",
-          "author": "Tini Younger",
-          "cover_url": "https://static01.nyt.com/bestsellers/images/9798217035410.jpg",
+          "id": "nyt:9780062680389",
+          "title": "Nimbus",
+          "author": "Jan Eldredge",
+          "cover_url": "https://static01.nyt.com/bestsellers/images/9780062680389.jpg",
           "subjects": [
-            "advice, how-to & miscellaneous"
+            "middle grade paperback"
           ],
-          "year": 2026,
+          "year": 2023,
           "category": "Otros",
-          "synopsis_short": "#1 NEW YORK TIMES BESTSELLER •…",
-          "synopsis_full": "#1 NEW YORK TIMES BESTSELLER • Cook like a pro with this approachable collection of over 100 foolproof recipes for go-to, comforting dishes from chef and creator Tini Younger. Social media sensation Tini Younger is a trained chef who loves classic and familiar comfort food dishes. This means she knows how to make the best possible versions of all the foods you crave, from dips and wings for game night to cheesy pastas for cozy nights in. Her recipes are foolproof and easy to follow yet created using a culinary pro’s sensibility, with top-notch technique and layers of flavors and textures in every bite. Tini became an expert in the kitchen through years of training in culinary school and on the line in restaurants—but she firmly believes that anyone can learn to cook. If she can do it, you can too! Now, she’s sharing everything she’s learned in a cookbook that makes mastering the basics simple and fun. In Today We Are Cooking, Tini shares over 100 recipes that build a strong foundation for beginner cooks. With learning opportunities baked into every recipe, Tini teaches you why you are doing something rather than just how to do it, all with her casual, unfussy approach. Today We Are Cooking is packed with plenty of easy, everyday meals that you’ll want to cook time and time again. You’ll find OG favorites like Tini’s Viral Mac and Cheese and her favorite Banana Bread plus dozens of new, elevated comfort food recipes, all of which have a special Tini spin—like Oven-Cooked BBQ Pulled Pork with Spicy Slaw, Chicken Soup with Homemade Noodles, and Creamy Grits with Sauteed Mushrooms and Butternut Squash. Every recipe highlights the skills you’ll learn while making it and includes pro tips from Tini along with ideas for how to “own it” with swaps or twists to personalize the dish. Tini covers all the staples for breakfast, dinner, game days, and more—and there’s even a chapter of her most beloved holiday dishes. Getting in the kitchen changed Tini’s life, so she’s passionate about helping home cooks gain their own confidence in the kitchen. Today We Are Cooking will be your go-to resource for recipes that work every time.",
+          "synopsis_short": "Nimbus had a rough start as…",
+          "synopsis_full": "Nimbus had a rough start as a kitten. But her fortunes changed the day she met Fletcher. The boy nursed her back to health from a life-threatening injury and adopted her. But when Fletcher's aunt brings home a mysterious jar, an ancient demon is unwittingly unleashed. Despite battling the monster to save her friend, Fletcher's superstitious aunt blames Nim for the attack and secretly abandons her at a dump. There, Nim is befriended by a theater-loving rat and taken in by a kindly witch named Agatha and her motley crew of cats. Nim soon discovers that her battle with the demon left her with special powers--but more than that, she begins to suspect that she has always been destined for something extraordinary. To return to her beloved Fletcher, Nim will need to harness her magical powersand enlist the help of her new friends. Along the way, she will discover she may be braver and luckier than she ever imagined. Quality, action-packed, magical middle grade fiction - with a spooky twist. Perfect for all young animal fans.",
           "source": "nyt",
           "score": 0.0
         },
         {
-          "id": "nyt:9780374621797",
-          "title": "Six Math Essentials",
-          "author": "Terence Tao",
-          "cover_url": "https://static01.nyt.com/bestsellers/images/9780374621797.jpg",
+          "id": "nyt:9781250144058",
+          "title": "Wish",
+          "author": "Barbara O'Connor",
+          "cover_url": "https://static01.nyt.com/bestsellers/images/9781250144058.jpg",
           "subjects": [
-            "advice, how-to & miscellaneous"
+            "middle grade paperback"
           ],
-          "year": 2026,
+          "year": 2016,
           "category": "Otros",
-          "synopsis_short": "The “Mozart of mathematics” invites readers…",
-          "synopsis_full": "The “Mozart of mathematics” invites readers on a brief tour of six core ideas—numbers, algebra, geometry, probability, analysis, and dynamics—that capture the beauty and power of mathematical thinking for everyone. In Six Math Essentials, the renowned mathematician and Fields Medalist Terence Tao introduces readers to six central concepts that have guided mathematicians from antiquity to the frontiers of what we know today and now help us make sense of our complex world. This slim, elegant volume explores numbers as the gateway to quantitative thinking; algebra as the gateway to abstraction; geometry as a way to calculate beyond what we can see; probability as a tool to navigate uncertainty with rigorous thinking; analysis as a means to tame the very large or the very small; and dynamics as the mathematics of change. Six Math Essentials—Tao’s first popular math book—provides a glimpse into the workings of Tao’s incomparable mind and how he thinks about the creativity and interconnectedness of the mathematical enterprise. Contrary to popular perception, math, he insists, isn’t magic—it's a powerful way of thinking that anyone can learn.",
+          "synopsis_short": "Don't miss Barbara O'Connor's other middle-grade…",
+          "synopsis_full": "Don't miss Barbara O'Connor's other middle-grade work—like Wonderland; How to Steal a Dog; Greetings from Nowhere; Fame and Glory in Freedom, Georgia; The Fantastic Secret of Owen Jester; and more! A touching, New York Times–bestselling story about a girl and her dog, perfect for young animal lovers. Eleven-year-old Charlie Reese has been making the same secret wish every day since fourth grade. She even has a list of all the ways there are to make the wish, such as cutting off the pointed end of a slice of pie and wishing on it as she takes the last bite. But when she is sent to the Blue Ridge Mountains of North Carolina to live with family she barely knows, it seems unlikely that her wish will ever come true. That is until she meets Wishbone, a skinny stray dog who captures her heart, and Howard, a neighbor boy who proves surprising in lots of ways. Suddenly Charlie is in serious danger of discovering that what she thought she wanted may not be what she needs at all. From award-winning author Barbara O'Connor comes a middle-grade novel about a girl who, with the help of a true-blue friend, a big-hearted aunt and uncle, and the dog of her dreams, unexpectedly learns the true meaning of family in the least likely of places. This title has Common Core connections.",
           "source": "nyt",
           "score": 0.0
         },
         {
-          "id": "nyt:9798217034123",
-          "title": "Simple Sugar",
-          "author": "Jenna Barnard",
-          "cover_url": "https://static01.nyt.com/bestsellers/images/9798217034123.jpg",
+          "id": "nyt:9780525431992",
+          "title": "Bad Blood",
+          "author": "John Carreyrou",
+          "cover_url": "https://static01.nyt.com/bestsellers/images/9780525431992.jpg",
           "subjects": [
-            "advice, how-to & miscellaneous"
+            "business"
           ],
-          "year": 2026,
+          "year": 2018,
           "category": "Otros",
-          "synopsis_short": "Satisfy your sweet tooth with 95…",
-          "synopsis_full": "Satisfy your sweet tooth with 95 easy recipes for crowd-pleasing, Midwest-inspired baked goods like brownies, loaf cakes, cookies, and pies, from the creator of Butternut Bakery—plus simple swaps to make every recipe gluten-free or dairy-free. “There’s something incredibly special about a baker who not only creates beautiful desserts but truly wants everyone at the table to enjoy them. That’s exactly what Jenna does in Simple Sugar.”—Sally McKenney, New York Times bestselling author of Sally’s Baking 101 Jenna Barnard is known for her comforting, down-to-earth, and delightfully simple baking recipes. Raised in the Midwest, Jenna grew up enjoying humble yet heavenly desserts like strawberry cake and chocolate pudding fudge pops—easy recipes made with love and often passed down on stained, handwritten notecards. She started her blog, Butternut Bakery, to capture the spirit of that delicious simplicity—no-fuss, nostalgic baking that is so beautifully unassuming, you can’t help but fall for it. Now, in her debut cookbook, Jenna proves that baking trends may come and go, but fudgy brownies, pillowy sugar cookies, and gooey cinnamon rolls will always reign supreme. In Simple Sugar, you’ll find 95 irresistible and effortless desserts for every occasion, including: Baked Bars: Cinnamon Sugar Butter Bars; Cookies & Cream Brownie Bark; Key Lime Graham Cracker Shortbread Party & Snack Cakes: Fresh Strawberry Sheet Cake; Confetti Crunch Cupcakes; Gooey Lemon Butter Cake Pies & Skillet Bakes: Malted Milk Skillet Cookie; Easy Peasy Peach Cobbler; Vanilla Maple Pumpkin Pie Breakfast & Brunch: Bakery-Style Chocolate Chip Muffins; Shine's Berry Scones; Sticky Maple Pecan Monkey Bread The best part is, Jenna’s bakes are accessible to everyone, including those with allergies or dietary restrictions—every single recipe includes optional swaps to easily make it gluten-free, dairy-free, or both, without sacrificing flavor. Simple Sugar hits the sweet spot for all your baking needs: the ingredients are easy to find, the techniques take minutes instead of hours, and taste rules over everything.",
+          "synopsis_short": "The rise and fall of Theranos,…",
+          "synopsis_full": "The rise and fall of Theranos, the biotech startup that failed to deliver on its promise to make blood testing more efficient.",
           "source": "nyt",
-          "score": 0.0
+          "score": -0.0007
         }
       ]
     }

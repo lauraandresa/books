@@ -1,24 +1,69 @@
 {
-  "generated_at": "2026-11-23T19:38:33.938452Z",
+  "generated_at": "2026-11-30T20:37:05.494463Z",
   "categories": [
     {
       "name": "Infantil y juvenil",
       "weight": 0.2,
       "items": [
         {
-          "id": "nyt:9781250857439",
-          "title": "Divine Rivals",
-          "author": "Rebecca Ross",
-          "cover_url": "https://static01.nyt.com/bestsellers/images/9781250857439.jpg",
+          "id": "nyt:9781665960168",
+          "title": "Deadlock",
+          "author": "Chloe Gong",
+          "cover_url": "https://static01.nyt.com/bestsellers/images/9781665960168.jpg",
           "subjects": [
             "young adult hardcover"
           ],
-          "year": 2023,
+          "year": 2026,
           "category": "Infantil y juvenil",
-          "synopsis_short": "Two young rival journalists find love…",
-          "synopsis_full": "Two young rival journalists find love through a magical connection. (Ages 13 to 18)",
+          "synopsis_short": "In this sequel to “Coldwire,” the…",
+          "synopsis_full": "In this sequel to “Coldwire,” the Coalition continues its battle to take down NileCorp. (Ages 14 and up)",
           "source": "nyt",
-          "score": -0.0504
+          "score": 0.0184
+        },
+        {
+          "id": "nyt:9781546171478",
+          "title": "Los Juegos Del Hambre (Edición Especial) / the Hunger Games (Special Edition)",
+          "author": "Suzanne Collins",
+          "cover_url": "https://static01.nyt.com/bestsellers/images/9781546171478.jpg",
+          "subjects": [
+            "children’s & young adult series"
+          ],
+          "year": 2008,
+          "category": "Infantil y juvenil",
+          "synopsis_short": "In a dystopia, a girl fights…",
+          "synopsis_full": "In a dystopia, a girl fights for survival on live TV. (Ages 12 and up)",
+          "source": "nyt",
+          "score": 0.0088
+        },
+        {
+          "id": "nyt:9781250376312",
+          "title": "Scorpion Deep",
+          "author": "CG Drews",
+          "cover_url": "https://static01.nyt.com/bestsellers/images/9781250376312.jpg",
+          "subjects": [
+            "young adult hardcover"
+          ],
+          "year": 2026,
+          "category": "Infantil y juvenil",
+          "synopsis_short": "Jonathan Covey performs a ritual that…",
+          "synopsis_full": "Jonathan Covey performs a ritual that awakens the god Scorpion Deep, which he later regrets. (Ages 13 to 18)",
+          "source": "nyt",
+          "score": 0.0041
+        },
+        {
+          "id": "nyt:9781250450890",
+          "title": "Heartless Hunter",
+          "author": "Kristen Ciccarelli",
+          "cover_url": "https://static01.nyt.com/bestsellers/images/9781250450890.jpg",
+          "subjects": [
+            "young adult hardcover"
+          ],
+          "year": 2025,
+          "category": "Infantil y juvenil",
+          "synopsis_short": "Rune, a witch, and Gideon, a…",
+          "synopsis_full": "Rune, a witch, and Gideon, a witch-hunter, fall in love. (Ages 13 to 18)",
+          "source": "nyt",
+          "score": 0.0034
         }
       ]
     },
@@ -27,64 +72,64 @@
       "weight": 0,
       "items": [
         {
-          "id": "nyt:9781464294358",
-          "title": "The Heist Before Christmas",
-          "author": "Lucy Score",
-          "cover_url": "https://static01.nyt.com/bestsellers/images/9781464294358.jpg",
+          "id": "nyt:9781464257902",
+          "title": "The Christmas Stocking Murders",
+          "author": "Denzil Meyrick",
+          "cover_url": "https://static01.nyt.com/bestsellers/images/9781464257902.jpg",
+          "subjects": [
+            "paperback trade fiction"
+          ],
+          "year": 2025,
+          "category": "Drama y literatura general",
+          "synopsis_short": "The second book in the Frank…",
+          "synopsis_full": "The second book in the Frank Grasby mystery series. A fisherman is found dead with a stocking around his throat at Christmas in 1953.",
+          "source": "nyt",
+          "score": 0.0921
+        },
+        {
+          "id": "nyt:9781464264610",
+          "title": "Beneath A Midnight Moon",
+          "author": "Catherine Cowles",
+          "cover_url": "https://static01.nyt.com/bestsellers/images/9781464264610.jpg",
           "subjects": [
             "paperback trade fiction"
           ],
           "year": 2026,
           "category": "Drama y literatura general",
-          "synopsis_short": "The fifth book in the Riley…",
-          "synopsis_full": "The fifth book in the Riley Thorn mystery series. Riley and her fiancé, Nick, go undercover at a mall to stop a theft ring.",
+          "synopsis_short": "The third book in the Starlight…",
+          "synopsis_full": "The third book in the Starlight Grove series. While pressures and threats mount, Aster reconnects with an old flame.",
           "source": "nyt",
-          "score": 0.0814
+          "score": 0.042
         },
         {
-          "id": "nyt:9781668224632",
-          "title": "Whale Harbor",
-          "author": "Mary Beth Keane",
-          "cover_url": "https://static01.nyt.com/bestsellers/images/9781668224632.jpg",
-          "subjects": [
-            "hardcover fiction"
-          ],
-          "year": null,
-          "category": "Drama y literatura general",
-          "synopsis_short": "After a tragedy in Ireland in…",
-          "synopsis_full": "After a tragedy in Ireland in the 1960s, a father chooses to send his 11 grieving sons in different directions.",
-          "source": "nyt",
-          "score": 0.0736
-        },
-        {
-          "id": "nyt:9781538758069",
-          "title": "All In",
-          "author": "David Baldacci",
-          "cover_url": "https://static01.nyt.com/bestsellers/images/9781538758069.jpg",
-          "subjects": [
-            "hardcover fiction"
-          ],
-          "year": 2026,
-          "category": "Drama y literatura general",
-          "synopsis_short": "The fourth book in the 6:20…",
-          "synopsis_full": "The fourth book in the 6:20 Man series. Travis Devine’s investigation uncovers a cabal intent on changing the global balance of power.",
-          "source": "nyt",
-          "score": 0.0696
-        },
-        {
-          "id": "nyt:9781668209172",
-          "title": "Season'S Reapings",
-          "author": "Sylvain Johnson",
-          "cover_url": "https://static01.nyt.com/bestsellers/images/9781668209172.jpg",
+          "id": "nyt:9780063577732",
+          "title": "25 Dates Of Christmas",
+          "author": "Kathryn Freeman",
+          "cover_url": "https://static01.nyt.com/bestsellers/images/9780063577732.jpg",
           "subjects": [
             "paperback trade fiction"
           ],
           "year": 2026,
           "category": "Drama y literatura general",
-          "synopsis_short": "A reimagining of “The Nutcracker” in…",
-          "synopsis_full": "A reimagining of “The Nutcracker” in which a serial killer known as the Mouse King rampages Montreal.",
+          "synopsis_short": "As the holidays approach, Anna honors…",
+          "synopsis_full": "As the holidays approach, Anna honors her brother’s dying wish, which was for her to work with his arrogant friend.",
           "source": "nyt",
-          "score": 0.0612
+          "score": 0.0385
+        },
+        {
+          "id": "nyt:9781538774236",
+          "title": "Brimstone",
+          "author": "Callie Hart",
+          "cover_url": "https://static01.nyt.com/bestsellers/images/9781538774236.jpg",
+          "subjects": [
+            "paperback trade fiction"
+          ],
+          "year": 2025,
+          "category": "Drama y literatura general",
+          "synopsis_short": "The second book in the Fae…",
+          "synopsis_full": "The second book in the Fae & Alchemy series. To save those close to them, Saeris and Fisher face a new set of dangers.",
+          "source": "nyt",
+          "score": 0.0373
         }
       ]
     },
@@ -93,62 +138,62 @@
       "weight": 0,
       "items": [
         {
-          "id": "nyt:9781984881045",
-          "title": "The Law Of The Sublime",
-          "author": "Robert Greene",
-          "cover_url": "https://static01.nyt.com/bestsellers/images/9781984881045.jpg",
-          "subjects": [
-            "advice, how-to & miscellaneous"
-          ],
-          "year": 2026,
-          "category": "Otros",
-          "synopsis_short": "From the author of the multimillion-copy…",
-          "synopsis_full": "From the author of the multimillion-copy bestsellers The 48 Laws of Power and The Laws of Human Nature comes a life-changing guide to transcending our own limits to master the power of the Sublime. We struggle today to find more meaning in our lives, and to experience the world in ways that go beyond the virtual. The Sublime connects us to the immense forces in the universe, to the inner worlds of other people, and even to other species, lifting us out of ourselves and giving us the dimensions and depths we yearn for in our lives. Robert Greene is a trusted guide for millions of readers, distilling ancient wisdom and philosophy into essential texts for seekers of power, social strategies, and mastery. Now he offers a roadmap to the Sublime, showing us how to liberate ourselves from the constraints of contemporary life. Greene draws from science, mythology, history, the arts, nature, and more to teach us how to: Open our eyes to the strangeness of being alive on this planet Free our minds from conventional ways of thinking and perceiving Harness the intuitions and practices of ancient civilizations to transcend the banalities of modern life Reconnect with our childhood selves to perceive the world anew Draw on the power found at the fringes of human consciousness Access our deepest core self to unleash our natural creative powers The Law of the Sublime opens us to a fuller, more intense relationship to life. Alongside awe-inspiring stories of sublime experiences, including near-death encounters, astonishing discoveries, and radical transformations of consciousness, Greene offers us exercises and meditations to connect with the Sublime that is all around us. This is another masterwork from Robert Greene and is an essential text for anyone in search of life’s deeper meaning.",
-          "source": "nyt",
-          "score": 0.0274
-        },
-        {
-          "id": "nyt:9781728276137",
-          "title": "How To Catch A Reindeer",
-          "author": "Alice Walstead",
-          "cover_url": "https://static01.nyt.com/bestsellers/images/9781728276137.jpg",
-          "subjects": [
-            "children’s picture books"
-          ],
-          "year": 2022,
-          "category": "Otros",
-          "synopsis_short": "The Catch Club Kids attempt to…",
-          "synopsis_full": "The Catch Club Kids attempt to nab Comet the reindeer. (Ages 4 to 8)",
-          "source": "nyt",
-          "score": 0.0139
-        },
-        {
-          "id": "nyt:9780063589834",
-          "title": "The Toast Of The Town",
-          "author": "Jory John",
-          "cover_url": "https://static01.nyt.com/bestsellers/images/9780063589834.jpg",
+          "id": "nyt:9798951035028",
+          "title": "Of All The Sniffs I Love The Most",
+          "author": "Tucker Budzyn",
+          "cover_url": "https://static01.nyt.com/bestsellers/images/9798951035028.jpg",
           "subjects": [
             "children’s picture books"
           ],
           "year": 2026,
           "category": "Otros",
-          "synopsis_short": "An obliging slice of toast helps…",
-          "synopsis_full": "An obliging slice of toast helps the citizens of Breadsburg. (Ages 4 to 8)",
+          "synopsis_short": "Tucker's favorite sniff is family. (Ages…",
+          "synopsis_full": "Tucker's favorite sniff is family. (Ages 4 to 8)",
           "source": "nyt",
-          "score": 0.0035
+          "score": 0.0107
         },
         {
-          "id": "nyt:9780316600903",
-          "title": "Season To Taste",
-          "author": "Corre Larkin",
-          "cover_url": "https://static01.nyt.com/bestsellers/images/9780316600903.jpg",
+          "id": "nyt:9780063587243",
+          "title": "The Angels Among Us",
+          "author": "Marc Siegel",
+          "cover_url": "https://static01.nyt.com/bestsellers/images/9780063587243.jpg",
           "subjects": [
             "advice, how-to & miscellaneous"
           ],
           "year": 2026,
           "category": "Otros",
-          "synopsis_short": "Recipes you won't find in a…",
-          "synopsis_full": "Recipes you won't find in a restaurant, but will want to learn by heart: the simple, comforting, Old World home cooking that has made @cocolarkincooks one of the most rapidly growing recipe creators online The most memorable meals of our lives seldom involve fancy restaurants. More often they involve simple food cooked with affection, and time spent lingering over a table at home with the people we love. Corre Larkin has built a rapidly growing online following by inviting her followers to share those kinds of meals--the ones you won't find in a restaurant, but will find in someone's home. Larkin's recipes are drawn from the family tables of Italy, France, and the UK, where regional classics are cooked from memory from what's on hand and shared with joy. All are shaped by an economy of effort, ingredients, and time. Some are on the table in thirty minutes, while others are suited for a leisurely Sunday, where slow cooking turns a handful of humble ingredients into a feast. Larkin knows that good food makes life better. From Lancashire Hot Pot to Braised Leeks and Potato Dauphinoise, each recipe captures the kind of cooking that feels instinctive and confident--and embodies the comfort of home. If you like to eat well, you're in great hands.",
+          "synopsis_short": "God’s messengers are walking among us.…",
+          "synopsis_full": "God’s messengers are walking among us. They are closer than you think. As soon as Dr. Marc Siegel’s The Miracles Among Us became an instant #1 bestseller, people started coming to him with stories of divine intervention in their lives. He realized how many of these stories revolved around the sudden and providential appear­ance of just the right person or being at the right time. In The Angels Among Us, Dr. Siegel shares riveting accounts of people who found themselves at a cross­roads, only to be redirected by a person—or an angelic presence—sent exactly when hope was fading. These narratives suggest that the coincidences we experience are often the hand of God working through others to pull us back from the edge. There is no witness more convincing than a doc­tor who, having exhausted every clinical explanation, finds that the only remaining truth is the hand of the divine. From a lone physician fighting a deadly high-seas virus outbreak on a stranded cruise ship to a missionary surgeon performing life-saving miracles in a bare-bones Kenyan clinic to two broken men discovering a “kinship of suffering” that would birth Alcoholics Anonymous—these extraordinary true stories reveal how God’s grace works through ordi­nary human hands. The Angels Among Us is a testament to the belief that, whether through a stranger’s kindness or an inex­plicable phenomenon, the Lord provides the path we need to find our way home to Him.",
+          "source": "nyt",
+          "score": 0.0075
+        },
+        {
+          "id": "nyt:9781536201376",
+          "title": "Dasher",
+          "author": "Matt Tavares",
+          "cover_url": "https://static01.nyt.com/bestsellers/images/9781536201376.jpg",
+          "subjects": [
+            "children’s picture books"
+          ],
+          "year": 2023,
+          "category": "Otros",
+          "synopsis_short": "The origin story of Dasher, the…",
+          "synopsis_full": "The origin story of Dasher, the first of Santa's flying reindeer. (Ages 4 to 8)",
+          "source": "nyt",
+          "score": 0.0047
+        },
+        {
+          "id": "nyt:9798217048298",
+          "title": "Conversation",
+          "author": "Vanessa Van Edwards",
+          "cover_url": "https://static01.nyt.com/bestsellers/images/9798217048298.jpg",
+          "subjects": [
+            "business"
+          ],
+          "year": 2026,
+          "category": "Otros",
+          "synopsis_short": "AN INSTANT NEW YORK TIMES BESTSELLER!…",
+          "synopsis_full": "AN INSTANT NEW YORK TIMES BESTSELLER! The powerful proven blueprint for confident conversations and meaningful connection, from New York Times bestselling author of Cues and Captivate Does the thought of small talk with strangers make you want to hide under the couch? Do you crave close friendships but find yourself overanalyzing every social interaction afterward? Do you want to be seen as confident, capable, and genuinely likable — without feeling fake or forced? Are you tired of communication advice that makes you feel manipulative, rehearsed, or inauthentic? If you feel like you were never taught the unspoken rules for how to interact with others, look no further. In Conversation, popular behavior researcher and New York Times bestselling people skills author Vanessa Van Edwards delivers a practical, science-backed playbook for transforming how you show up in any situation. Grounded in decades of research and written in clear, engaging language, Conversation gives you a powerful framework for mastering small talk, building instant rapport, and being the most memorable person in the room (in a good way!) You’ll discover how to: Break the ice without being awkward Stop overthinking what to say next and tune in to your conversation partner Pose the 9 power questions that will level up any relationship Change the subject or end a conversation without damaging the relationship Decode people’s personality patterns so you’re never guessing how to respond Be authentically assertive so you come across as both credible and likable without sacrificing what makes you, you If you’re ready to feel grounded instead of anxious, speak with authority without sounding rehearsed, and build relationships that elevate both your career and your personal life — this book will show you how.",
           "source": "nyt",
           "score": 0.0
         }
