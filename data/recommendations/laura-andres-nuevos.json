@@ -1,24 +1,24 @@
 {
-  "generated_at": "2026-11-30T20:37:54.134728Z",
+  "generated_at": "2026-12-07T21:08:25.190422Z",
   "categories": [
     {
       "name": "Infantil y juvenil",
       "weight": 0.2,
       "items": [
         {
-          "id": "nyt:9781665990837",
-          "title": "Dork Diaries",
-          "author": "Rachel Renée Russell",
-          "cover_url": "https://static01.nyt.com/bestsellers/images/9781665990837.jpg",
+          "id": "nyt:9798217308156",
+          "title": "The Unordinary Book Of Ideas",
+          "author": "Half-Asleep Chris",
+          "cover_url": "https://static01.nyt.com/bestsellers/images/9798217308156.jpg",
           "subjects": [
-            "children’s & young adult series"
+            "young adult hardcover"
           ],
-          "year": 2015,
+          "year": 2026,
           "category": "Infantil y juvenil",
-          "synopsis_short": "Nikki Maxwell navigates the halls of…",
-          "synopsis_full": "Nikki Maxwell navigates the halls of middle school. (Ages 9 to 13)",
+          "synopsis_short": "Fifty-plus arts and crafts projects that…",
+          "synopsis_full": "Fifty-plus arts and crafts projects that can be made from everyday materials. (Ages 12 and up)",
           "source": "nyt",
-          "score": -0.0002
+          "score": -0.0262
         }
       ]
     },
@@ -27,130 +27,130 @@
       "weight": 0,
       "items": [
         {
-          "id": "nyt:9781250431363",
-          "title": "Birth Of The Witch",
-          "author": "Nora Roberts",
-          "cover_url": "https://static01.nyt.com/bestsellers/images/9781250431363.jpg",
+          "id": "gb:_8XyEQAAQBAJ",
+          "title": "Saint of Silence",
+          "author": "Heba Al-Wasity",
+          "cover_url": "http://books.google.com/books/content?id=_8XyEQAAQBAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api",
           "subjects": [
-            "hardcover fiction"
+            "fiction"
           ],
-          "year": 2026,
+          "year": 2027,
           "category": "Drama y literatura general",
-          "synopsis_short": "Thirteen-year-old Neve McShane learns of her…",
-          "synopsis_full": "Thirteen-year-old Neve McShane learns of her magical heritage and is tasked with stopping a growing darkness.",
-          "source": "nyt",
-          "score": 0.0366
+          "synopsis_short": "Sin sinopsis disponible.",
+          "synopsis_full": "No hay sinopsis disponible para este libro.",
+          "source": "googlebooks",
+          "score": 1.6794
         },
         {
-          "id": "nyt:9781538787274",
-          "title": "Quicksilver",
-          "author": "Callie Hart",
-          "cover_url": "https://static01.nyt.com/bestsellers/images/9781538787274.jpg",
+          "id": "gb:PiycEQAAQBAJ",
+          "title": "Nautilus",
+          "author": "Nick Croydon",
+          "cover_url": "http://books.google.com/books/content?id=PiycEQAAQBAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api",
+          "subjects": [
+            "fiction"
+          ],
+          "year": 2027,
+          "category": "Drama y literatura general",
+          "synopsis_short": "The second novel from the author…",
+          "synopsis_full": "The second novel from the author of gripping historical thriller, The Turing Protocol. Nautilus is a machine with the astonishing power to send messages eight weeks back in time. Its users must follow a set of protocols established by its inventor, Alan Turing, including that it can only be used by a descendant of his family, and only to avert global disasters. But what would happen if it fell into the wrong hands? The machine is in the custody of Turing’s granddaughter, Annabelle, but she’s unaware that her husband, Edward, is plotting to use it for his own personal gain. And Edward isn’t the only one with designs on the machine. Other rogue operators want to harness its abilities, and they have even bigger targets in their sights: they want to use it for power, manipulation and even to bring down nations. Will the machine’s capacity for good outweigh its potential for catastrophic harm? In this follow-up to the bestselling The Turing Protocol, the fate of Nautilus – and of the whole world – is on a knife’s edge. PRAISE FOR THE TURING PROTOCOL: ‘An incredible debut’ DON WINSLOW, New York Times bestselling author of The Cartel ‘The Time Machine meets The Da Vinci Code’ CHRIS HAMMER, internationally bestselling author of Scrublands ‘A smart, gripping thriller with an amazing big idea behind it. I loved it’ T.J. NEWMAN, internationally bestselling author of Falling ‘A fascinating alternative history with an intriguing “what if” at its core’ DERVLA McTIERNAN, internationally bestselling author of What Happened to Nina? ‘A ripping tale of past-careens-into-present fiction. Urgent morse code message to my past self: READ THE TURING PROTOCOL NOW’ TRENT DALTON, internationally bestselling author of Boy Swallows Universe A Simon & Schuster eBook. Simon & Schuster has a great book for every reader.",
+          "source": "googlebooks",
+          "score": 1.6322
+        },
+        {
+          "id": "nyt:9781464227332",
+          "title": "The Intruder",
+          "author": "Freida McFadden",
+          "cover_url": "https://static01.nyt.com/bestsellers/images/9781464227332.jpg",
           "subjects": [
             "paperback trade fiction"
           ],
-          "year": 2024,
+          "year": 2025,
           "category": "Drama y literatura general",
-          "synopsis_short": "Saeris is transported to a dangerous…",
-          "synopsis_full": "Saeris is transported to a dangerous land of ice and snow, where she must contend with a Fae warrior who has suspect agendas.",
+          "synopsis_short": "During a rough storm, Casey puts…",
+          "synopsis_full": "During a rough storm, Casey puts herself in danger when she lets a girl, who is covered in blood, into her cabin.",
           "source": "nyt",
-          "score": 0.0324
+          "score": 0.0629
         },
         {
-          "id": "nyt:9781464243684",
-          "title": "Christmas Staycation",
-          "author": "Meghan Quinn",
-          "cover_url": "https://static01.nyt.com/bestsellers/images/9781464243684.jpg",
+          "id": "nyt:9781668656051",
+          "title": "The Hollow",
+          "author": "Michael Connelly",
+          "cover_url": "https://static01.nyt.com/bestsellers/images/9781668656051.jpg",
           "subjects": [
-            "paperback trade fiction"
+            "audio fiction"
           ],
           "year": 2026,
           "category": "Drama y literatura general",
-          "synopsis_short": "The third book in the \"How…",
-          "synopsis_full": "The third book in the \"How My Neighbor Stole Christmas\" series. Taran is caught between brothers this holiday season.",
+          "synopsis_short": "The 21st book in the Harry…",
+          "synopsis_full": "The 21st book in the Harry Bosch series. Bosch investigates the facility where he was a ward of the state in his youth. Read by Titus Welliver and Cameron Monaghan. 8 hours, 36 minutes unabridged.",
           "source": "nyt",
-          "score": 0.0084
-        },
-        {
-          "id": "nyt:9781538780046",
-          "title": "A Married Little Christmas",
-          "author": "Abby Jimenez",
-          "cover_url": "https://static01.nyt.com/bestsellers/images/9781538780046.jpg",
-          "subjects": [
-            "hardcover fiction"
-          ],
-          "year": 2026,
-          "category": "Drama y literatura general",
-          "synopsis_short": "A collection of three holiday novellas:…",
-          "synopsis_full": "A collection of three holiday novellas: “Sweater Weather,” “Stealing Christmas” and “Marry Little Christmas.”",
-          "source": "nyt",
-          "score": -0.0228
+          "score": 0.0441
         }
       ]
     },
     {
-      "name": "Otros",
+      "name": "No ficción",
       "weight": 0,
       "items": [
         {
-          "id": "nyt:9798217223138",
-          "title": "Is This A Plum?",
-          "author": "Dan Ojari and Finn Ojari",
-          "cover_url": "https://static01.nyt.com/bestsellers/images/9798217223138.jpg",
+          "id": "nyt:9780307279286",
+          "title": "Say Nothing",
+          "author": "Patrick Radden Keefe",
+          "cover_url": "https://static01.nyt.com/bestsellers/images/9780307279286.jpg",
           "subjects": [
-            "children’s picture books"
-          ],
-          "year": 2028,
-          "category": "Otros",
-          "synopsis_short": "Images aren’t quite what they seem…",
-          "synopsis_full": "Images aren’t quite what they seem to be. (Ages 3 to 7)",
-          "source": "nyt",
-          "score": 0.0003
-        },
-        {
-          "id": "nyt:9780062680389",
-          "title": "Nimbus",
-          "author": "Jan Eldredge",
-          "cover_url": "https://static01.nyt.com/bestsellers/images/9780062680389.jpg",
-          "subjects": [
-            "middle grade paperback"
-          ],
-          "year": 2023,
-          "category": "Otros",
-          "synopsis_short": "Nimbus had a rough start as…",
-          "synopsis_full": "Nimbus had a rough start as a kitten. But her fortunes changed the day she met Fletcher. The boy nursed her back to health from a life-threatening injury and adopted her. But when Fletcher's aunt brings home a mysterious jar, an ancient demon is unwittingly unleashed. Despite battling the monster to save her friend, Fletcher's superstitious aunt blames Nim for the attack and secretly abandons her at a dump. There, Nim is befriended by a theater-loving rat and taken in by a kindly witch named Agatha and her motley crew of cats. Nim soon discovers that her battle with the demon left her with special powers--but more than that, she begins to suspect that she has always been destined for something extraordinary. To return to her beloved Fletcher, Nim will need to harness her magical powersand enlist the help of her new friends. Along the way, she will discover she may be braver and luckier than she ever imagined. Quality, action-packed, magical middle grade fiction - with a spooky twist. Perfect for all young animal fans.",
-          "source": "nyt",
-          "score": 0.0
-        },
-        {
-          "id": "nyt:9781250144058",
-          "title": "Wish",
-          "author": "Barbara O'Connor",
-          "cover_url": "https://static01.nyt.com/bestsellers/images/9781250144058.jpg",
-          "subjects": [
-            "middle grade paperback"
-          ],
-          "year": 2016,
-          "category": "Otros",
-          "synopsis_short": "Don't miss Barbara O'Connor's other middle-grade…",
-          "synopsis_full": "Don't miss Barbara O'Connor's other middle-grade work—like Wonderland; How to Steal a Dog; Greetings from Nowhere; Fame and Glory in Freedom, Georgia; The Fantastic Secret of Owen Jester; and more! A touching, New York Times–bestselling story about a girl and her dog, perfect for young animal lovers. Eleven-year-old Charlie Reese has been making the same secret wish every day since fourth grade. She even has a list of all the ways there are to make the wish, such as cutting off the pointed end of a slice of pie and wishing on it as she takes the last bite. But when she is sent to the Blue Ridge Mountains of North Carolina to live with family she barely knows, it seems unlikely that her wish will ever come true. That is until she meets Wishbone, a skinny stray dog who captures her heart, and Howard, a neighbor boy who proves surprising in lots of ways. Suddenly Charlie is in serious danger of discovering that what she thought she wanted may not be what she needs at all. From award-winning author Barbara O'Connor comes a middle-grade novel about a girl who, with the help of a true-blue friend, a big-hearted aunt and uncle, and the dog of her dreams, unexpectedly learns the true meaning of family in the least likely of places. This title has Common Core connections.",
-          "source": "nyt",
-          "score": 0.0
-        },
-        {
-          "id": "nyt:9780525431992",
-          "title": "Bad Blood",
-          "author": "John Carreyrou",
-          "cover_url": "https://static01.nyt.com/bestsellers/images/9780525431992.jpg",
-          "subjects": [
-            "business"
+            "paperback nonfiction"
           ],
           "year": 2018,
-          "category": "Otros",
-          "synopsis_short": "The rise and fall of Theranos,…",
-          "synopsis_full": "The rise and fall of Theranos, the biotech startup that failed to deliver on its promise to make blood testing more efficient.",
+          "category": "No ficción",
+          "synopsis_short": "A look at the conflict in…",
+          "synopsis_full": "A look at the conflict in Northern Ireland known as the Troubles; the basis of the TV series.",
           "source": "nyt",
-          "score": -0.0007
+          "score": 0.0205
+        },
+        {
+          "id": "nyt:9780062879936",
+          "title": "The Mosquito Bowl",
+          "author": "Buzz Bissinger",
+          "cover_url": "https://static01.nyt.com/bestsellers/images/9780062879936.jpg",
+          "subjects": [
+            "paperback nonfiction"
+          ],
+          "year": 2022,
+          "category": "No ficción",
+          "synopsis_short": "The Pulitzer Prize-winning journalist depicts the…",
+          "synopsis_full": "The Pulitzer Prize-winning journalist depicts the service of college football players who served in the Marines during World War II.",
+          "source": "nyt",
+          "score": 0.0191
+        },
+        {
+          "id": "nyt:9781668656358",
+          "title": "Promise Me, America",
+          "author": "Joe Biden",
+          "cover_url": "https://static01.nyt.com/bestsellers/images/9781668656358.jpg",
+          "subjects": [
+            "audio nonfiction"
+          ],
+          "year": 2026,
+          "category": "No ficción",
+          "synopsis_short": "In his presidential memoir, Biden evaluates…",
+          "synopsis_full": "In his presidential memoir, Biden evaluates how he dealt with difficulties he encountered while serving in the White House. Read by Will Damron. 15 hours, 34 minutes unabridged.",
+          "source": "nyt",
+          "score": 0.0122
+        },
+        {
+          "id": "nyt:9781668276884",
+          "title": "Look At Me",
+          "author": "Dustin Hoffman and Ariel Levy",
+          "cover_url": "https://static01.nyt.com/bestsellers/images/9781668276884.jpg",
+          "subjects": [
+            "hardcover nonfiction"
+          ],
+          "year": 2026,
+          "category": "No ficción",
+          "synopsis_short": "The Academy Award-winning actor recounts his…",
+          "synopsis_full": "The Academy Award-winning actor recounts his career in film and theater across six decades.",
+          "source": "nyt",
+          "score": 0.0002
         }
       ]
     }

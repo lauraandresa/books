@@ -1,69 +1,69 @@
 {
-  "generated_at": "2026-11-30T20:37:05.494463Z",
+  "generated_at": "2026-12-07T21:08:02.067992Z",
   "categories": [
     {
       "name": "Infantil y juvenil",
       "weight": 0.2,
       "items": [
         {
-          "id": "nyt:9781665960168",
-          "title": "Deadlock",
-          "author": "Chloe Gong",
-          "cover_url": "https://static01.nyt.com/bestsellers/images/9781665960168.jpg",
+          "id": "nyt:9780063573307",
+          "title": "The Secret Santa Setup",
+          "author": "Sarah Hutt",
+          "cover_url": "https://static01.nyt.com/bestsellers/images/9780063573307.jpg",
           "subjects": [
-            "young adult hardcover"
+            "young adult paperback"
           ],
           "year": 2026,
           "category": "Infantil y juvenil",
-          "synopsis_short": "In this sequel to “Coldwire,” the…",
-          "synopsis_full": "In this sequel to “Coldwire,” the Coalition continues its battle to take down NileCorp. (Ages 14 and up)",
+          "synopsis_short": "Count down to Christmas in 25…",
+          "synopsis_full": "Count down to Christmas in 25 romantic, sealed chapters! Sixteen-year-old Amanda Mathers has big plans for December: Work at the Matcha-Do About Coffee pop up at Post Christmas tree farm, convince her parents to let her travel abroad this summer, and pull off a Secret Santa with her friends. What she doesn’t plan on is Luke Post. He looks hot carrying cut trees, but he gives Amanda the cold shoulder. When she pulls his name in Secret Santa she has no idea what to give him. But getting to know each other may turn out to be all they could ever want for Christmas. Open one sealed chapter each day from December 1 until Christmas! Enemies to Lovers: Luke likes things the way they always have been, and that does not include having Amanda at the farm. But Amanda isn’t going to let Luke’s bad attitude distract her from her goals. Forced Proximity: Simmering tension threatens to bubble over with these two stuck sharing the same small farm stand. Slow Burn: Their romance brews slowly, like cocoa on a cold winter’s night...",
           "source": "nyt",
-          "score": 0.0184
+          "score": 0.0065
         },
         {
-          "id": "nyt:9781546171478",
-          "title": "Los Juegos Del Hambre (Edición Especial) / the Hunger Games (Special Edition)",
-          "author": "Suzanne Collins",
-          "cover_url": "https://static01.nyt.com/bestsellers/images/9781546171478.jpg",
+          "id": "nyt:9780759555402",
+          "title": "The Inheritance Games",
+          "author": "Jennifer Lynn Barnes",
+          "cover_url": "https://static01.nyt.com/bestsellers/images/9780759555402.jpg",
           "subjects": [
             "children’s & young adult series"
           ],
-          "year": 2008,
+          "year": 2020,
           "category": "Infantil y juvenil",
-          "synopsis_short": "In a dystopia, a girl fights…",
-          "synopsis_full": "In a dystopia, a girl fights for survival on live TV. (Ages 12 and up)",
+          "synopsis_short": "Avery Grambs tries to figure out…",
+          "synopsis_full": "Avery Grambs tries to figure out why an inheritance from a stranger was bestowed upon her. (Ages 12 to 18)",
           "source": "nyt",
-          "score": 0.0088
+          "score": 0.0034
         },
         {
-          "id": "nyt:9781250376312",
-          "title": "Scorpion Deep",
-          "author": "CG Drews",
-          "cover_url": "https://static01.nyt.com/bestsellers/images/9781250376312.jpg",
+          "id": "nyt:9780316629454",
+          "title": "Crepúsculo",
+          "author": "Stephenie Meyer",
+          "cover_url": "https://static01.nyt.com/bestsellers/images/9780316629454.jpg",
+          "subjects": [
+            "children’s & young adult series"
+          ],
+          "year": 2007,
+          "category": "Infantil y juvenil",
+          "synopsis_short": "Vampires and werewolves and their intrigues…",
+          "synopsis_full": "Vampires and werewolves and their intrigues in high school. (Ages 12 and up)",
+          "source": "nyt",
+          "score": -0.0042
+        },
+        {
+          "id": "nyt:9798217453269",
+          "title": "Wings Of Reverie",
+          "author": "Anna Bright",
+          "cover_url": "https://static01.nyt.com/bestsellers/images/9798217453269.jpg",
           "subjects": [
             "young adult hardcover"
           ],
           "year": 2026,
           "category": "Infantil y juvenil",
-          "synopsis_short": "Jonathan Covey performs a ritual that…",
-          "synopsis_full": "Jonathan Covey performs a ritual that awakens the god Scorpion Deep, which he later regrets. (Ages 13 to 18)",
+          "synopsis_short": "Periwinkle and Weaver embark on a…",
+          "synopsis_full": "Periwinkle and Weaver embark on a quest to find the magic tools to save the Pixie Dust Tree. (Ages 12 and up)",
           "source": "nyt",
-          "score": 0.0041
-        },
-        {
-          "id": "nyt:9781250450890",
-          "title": "Heartless Hunter",
-          "author": "Kristen Ciccarelli",
-          "cover_url": "https://static01.nyt.com/bestsellers/images/9781250450890.jpg",
-          "subjects": [
-            "young adult hardcover"
-          ],
-          "year": 2025,
-          "category": "Infantil y juvenil",
-          "synopsis_short": "Rune, a witch, and Gideon, a…",
-          "synopsis_full": "Rune, a witch, and Gideon, a witch-hunter, fall in love. (Ages 13 to 18)",
-          "source": "nyt",
-          "score": 0.0034
+          "score": -0.0053
         }
       ]
     },
@@ -72,64 +72,64 @@
       "weight": 0,
       "items": [
         {
-          "id": "nyt:9781464257902",
-          "title": "The Christmas Stocking Murders",
-          "author": "Denzil Meyrick",
-          "cover_url": "https://static01.nyt.com/bestsellers/images/9781464257902.jpg",
+          "id": "gb:MCryEQAAQBAJ",
+          "title": "Bajamar",
+          "author": "Ibon Martín",
+          "cover_url": "http://books.google.com/books/content?id=MCryEQAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api",
           "subjects": [
-            "paperback trade fiction"
-          ],
-          "year": 2025,
-          "category": "Drama y literatura general",
-          "synopsis_short": "The second book in the Frank…",
-          "synopsis_full": "The second book in the Frank Grasby mystery series. A fisherman is found dead with a stocking around his throat at Christmas in 1953.",
-          "source": "nyt",
-          "score": 0.0921
-        },
-        {
-          "id": "nyt:9781464264610",
-          "title": "Beneath A Midnight Moon",
-          "author": "Catherine Cowles",
-          "cover_url": "https://static01.nyt.com/bestsellers/images/9781464264610.jpg",
-          "subjects": [
-            "paperback trade fiction"
+            "fiction"
           ],
           "year": 2026,
           "category": "Drama y literatura general",
-          "synopsis_short": "The third book in the Starlight…",
-          "synopsis_full": "The third book in the Starlight Grove series. While pressures and threats mount, Aster reconnects with an old flame.",
-          "source": "nyt",
-          "score": 0.042
+          "synopsis_short": "Vuelve el mejor suspense La nueva…",
+          "synopsis_full": "Vuelve el mejor suspense La nueva novela de Ibon Martin tras el éxito de la serie de la inspectora Cestero. Una idílica villa marinera a orillas del Cantabrico castigada por la especulación inmobiliaria. Una influencer defensora del turismo sostenible muerta en extrañas circunstancias. Demasiados intereses en juego. HAY SECRETOS QUE QUEDAN AL DESCUBIERTO CUANDO BAJA LA MAREA.",
+          "source": "googlebooks",
+          "score": 0.3009
         },
         {
-          "id": "nyt:9780063577732",
-          "title": "25 Dates Of Christmas",
-          "author": "Kathryn Freeman",
-          "cover_url": "https://static01.nyt.com/bestsellers/images/9780063577732.jpg",
+          "id": "gb:FFSNEQAAQBAJ",
+          "title": "The Parisian Heist",
+          "author": "Jo Piazza",
+          "cover_url": "http://books.google.com/books/content?id=FFSNEQAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api",
           "subjects": [
-            "paperback trade fiction"
+            "fiction"
           ],
           "year": 2026,
           "category": "Drama y literatura general",
-          "synopsis_short": "As the holidays approach, Anna honors…",
-          "synopsis_full": "As the holidays approach, Anna honors her brother’s dying wish, which was for her to work with his arrogant friend.",
-          "source": "nyt",
-          "score": 0.0385
+          "synopsis_short": "From the bestselling author of The…",
+          "synopsis_full": "From the bestselling author of The Sicilian Inheritance and Everyone Is Lying to You comes a propulsive dual-timeline mystery drenched in art-world intrigue and brimming with family secrets, betrayal, and the intoxicating lure of power. Emma, a struggling American artist in Paris, thought she had left her dreams behind when she took a job cleaning for the city’s wealthy elite. Then she meets Stella Swanson, the widow of one of the most notorious art dealers in the business. The Swansons move in a world where billionaires, oligarchs, and heads of state pay fortunes for masterpieces. Drawn in by their dazzling wealth and the pull of a dangerously charming grandson, Emma becomes both a player and a pawn in a family battle to protect their empire and conceal its crimes. In the late 1800s, the young widow Jo van Gogh inherits hundreds of paintings from her brother-in-law Vincent that the art world deems worthless. Determined to prove their genius, and to secure a future for herself and her young son, she becomes consumed by Vincent’s legacy. As her devotion deepens, a vanished painting and a thwarted love affair leave her unsure who she can trust and how much of herself she’s willing to lose in the process. From glittering auction houses to the idyllic canals of Amsterdam and the grand museums of Paris, the lives of these two women converge as Emma uncovers the Swanson family’s darkest secrets and agrees to mastermind a daring heist inside the Musée d’Orsay. The stakes have never been higher, and these women refuse to be written out of history, no matter the cost.",
+          "source": "googlebooks",
+          "score": 0.2267
         },
         {
-          "id": "nyt:9781538774236",
-          "title": "Brimstone",
-          "author": "Callie Hart",
-          "cover_url": "https://static01.nyt.com/bestsellers/images/9781538774236.jpg",
+          "id": "gb:Mei1EQAAQBAJ",
+          "title": "Mestra",
+          "author": "Madeline Miller",
+          "cover_url": "http://books.google.com/books/content?id=Mei1EQAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api",
           "subjects": [
-            "paperback trade fiction"
+            "fiction"
           ],
-          "year": 2025,
+          "year": 2026,
           "category": "Drama y literatura general",
-          "synopsis_short": "The second book in the Fae…",
-          "synopsis_full": "The second book in the Fae & Alchemy series. To save those close to them, Saeris and Fisher face a new set of dangers.",
-          "source": "nyt",
-          "score": 0.0373
+          "synopsis_short": "A brilliant new short story from…",
+          "synopsis_full": "A brilliant new short story from the #1 New York Times bestselling author Madeline Miller—her first new work of fiction since the publication of Circe—that vibrantly reimagines the powerful and forgotten myth of Mestra. A cursed father, a gifted daughter Mestra, daughter of the King of Thessaly, is granted a unique gift by Poseidon: The ability to transform herself into any being she can imagine. Her father, on the other hand, is cursed. As punishment for disrespecting the goddess Demeter, he is in possession of an unnatural, insatiable hunger. Devoted Mestra suggests using her new gift to help her father. But if his hunger is bottomless, how much will he take from her? Soon she must decide: Will she keep helping her father survive or finally break free? A jewel-like tale of human fallibility, and her first new work of fiction since the publication of Circe, Mestra confirms Madeline Miller as our high priestess of mythology.",
+          "source": "googlebooks",
+          "score": 0.2252
+        },
+        {
+          "id": "gb:WPEQEgAAQBAJ",
+          "title": "Celestial Royal Awakening",
+          "author": "Jennings S.G",
+          "cover_url": "http://books.google.com/books/content?id=WPEQEgAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api",
+          "subjects": [
+            "fiction"
+          ],
+          "year": 2026,
+          "category": "Drama y literatura general",
+          "synopsis_short": "He was never meant to remember.…",
+          "synopsis_full": "He was never meant to remember. Stephen DeThomas has spent his life learning how to survive. Raised in foster care after a mysterious explosion claims his mother, Stephen grows up with little more than a strange pendant, unexplained visions, and questions no one can answer. But beneath the quiet, guarded teenager is a mind capable of seeing patterns others cannot—and a destiny that has been waiting for him since birth. On his sixteenth birthday, everything changes. A powerful surge awakens something buried within Stephen, sending a signal across Earth and revealing that his existence is connected to a forgotten celestial bloodline. Suddenly, strangers begin searching for him, ancient forces begin to stir, and the people closest to him are drawn into a conflict that began generations before he was born. With his chosen brother La'Morse, the brilliant strategist TyWana, and a group of mysterious heirs tied to the same lost legacy, Stephen must uncover the truth behind the pendant, the visions, and the civilization that vanished from history. But the Voidox are coming. And they don't want Stephen to discover who he is. They want him erased. As the boundaries between his life on Earth and the lost world of Lumina begin to disappear, Stephen faces the ultimate question: Can he become the king he was destined to be without losing the boy who fought so hard to survive? Celestial Royal Awakening is a story of identity, chosen family, survival, ancient power, and the courage to reclaim a legacy that the universe itself refused to forget.",
+          "source": "googlebooks",
+          "score": 0.2246
         }
       ]
     },
@@ -138,64 +138,64 @@
       "weight": 0,
       "items": [
         {
-          "id": "nyt:9798951035028",
-          "title": "Of All The Sniffs I Love The Most",
-          "author": "Tucker Budzyn",
-          "cover_url": "https://static01.nyt.com/bestsellers/images/9798951035028.jpg",
+          "id": "nyt:9781492646310",
+          "title": "How To Catch An Elf",
+          "author": "Adam Wallace",
+          "cover_url": "https://static01.nyt.com/bestsellers/images/9781492646310.jpg",
           "subjects": [
             "children’s picture books"
           ],
-          "year": 2026,
+          "year": 2016,
           "category": "Otros",
-          "synopsis_short": "Tucker's favorite sniff is family. (Ages…",
-          "synopsis_full": "Tucker's favorite sniff is family. (Ages 4 to 8)",
+          "synopsis_short": "A tiny narrator dodges traps while…",
+          "synopsis_full": "A tiny narrator dodges traps while making the Christmas rounds. (Ages 3 to 6)",
           "source": "nyt",
-          "score": 0.0107
+          "score": 0.0233
         },
         {
-          "id": "nyt:9780063587243",
-          "title": "The Angels Among Us",
-          "author": "Marc Siegel",
-          "cover_url": "https://static01.nyt.com/bestsellers/images/9780063587243.jpg",
+          "id": "nyt:9781974766703",
+          "title": "One Piece, Vol. 113",
+          "author": "Eiichiro Oda",
+          "cover_url": "https://static01.nyt.com/bestsellers/images/9781974766703.jpg",
           "subjects": [
-            "advice, how-to & miscellaneous"
+            "graphic books and manga"
           ],
           "year": 2026,
           "category": "Otros",
-          "synopsis_short": "God’s messengers are walking among us.…",
-          "synopsis_full": "God’s messengers are walking among us. They are closer than you think. As soon as Dr. Marc Siegel’s The Miracles Among Us became an instant #1 bestseller, people started coming to him with stories of divine intervention in their lives. He realized how many of these stories revolved around the sudden and providential appear­ance of just the right person or being at the right time. In The Angels Among Us, Dr. Siegel shares riveting accounts of people who found themselves at a cross­roads, only to be redirected by a person—or an angelic presence—sent exactly when hope was fading. These narratives suggest that the coincidences we experience are often the hand of God working through others to pull us back from the edge. There is no witness more convincing than a doc­tor who, having exhausted every clinical explanation, finds that the only remaining truth is the hand of the divine. From a lone physician fighting a deadly high-seas virus outbreak on a stranded cruise ship to a missionary surgeon performing life-saving miracles in a bare-bones Kenyan clinic to two broken men discovering a “kinship of suffering” that would birth Alcoholics Anonymous—these extraordinary true stories reveal how God’s grace works through ordi­nary human hands. The Angels Among Us is a testament to the belief that, whether through a stranger’s kindness or an inex­plicable phenomenon, the Lord provides the path we need to find our way home to Him.",
+          "synopsis_short": "Monkey D. Luffy and his crew…",
+          "synopsis_full": "Monkey D. Luffy and his crew battle the Holy Knights of the World Government, who use an unusual power on the children of the giants.",
           "source": "nyt",
-          "score": 0.0075
+          "score": 0.0144
         },
         {
-          "id": "nyt:9781536201376",
-          "title": "Dasher",
-          "author": "Matt Tavares",
-          "cover_url": "https://static01.nyt.com/bestsellers/images/9781536201376.jpg",
+          "id": "nyt:9781419773211",
+          "title": "The Web Of War",
+          "author": "Nathan Hale",
+          "cover_url": "https://static01.nyt.com/bestsellers/images/9781419773211.jpg",
           "subjects": [
-            "children’s picture books"
+            "graphic books and manga"
           ],
-          "year": 2023,
+          "year": 2026,
           "category": "Otros",
-          "synopsis_short": "The origin story of Dasher, the…",
-          "synopsis_full": "The origin story of Dasher, the first of Santa's flying reindeer. (Ages 4 to 8)",
+          "synopsis_short": "The 14th book in the Hazardous…",
+          "synopsis_full": "The 14th book in the Hazardous Tales series. Turning points in World War II, such as the operation known as D-Day, are told in this graphic novel.",
           "source": "nyt",
-          "score": 0.0047
+          "score": 0.0117
         },
         {
-          "id": "nyt:9798217048298",
-          "title": "Conversation",
-          "author": "Vanessa Van Edwards",
-          "cover_url": "https://static01.nyt.com/bestsellers/images/9798217048298.jpg",
+          "id": "nyt:9798318604539",
+          "title": "The Human Advantage",
+          "author": "Jeremy Utley",
+          "cover_url": "https://static01.nyt.com/bestsellers/images/9798318604539.jpg",
           "subjects": [
             "business"
           ],
           "year": 2026,
           "category": "Otros",
-          "synopsis_short": "AN INSTANT NEW YORK TIMES BESTSELLER!…",
-          "synopsis_full": "AN INSTANT NEW YORK TIMES BESTSELLER! The powerful proven blueprint for confident conversations and meaningful connection, from New York Times bestselling author of Cues and Captivate Does the thought of small talk with strangers make you want to hide under the couch? Do you crave close friendships but find yourself overanalyzing every social interaction afterward? Do you want to be seen as confident, capable, and genuinely likable — without feeling fake or forced? Are you tired of communication advice that makes you feel manipulative, rehearsed, or inauthentic? If you feel like you were never taught the unspoken rules for how to interact with others, look no further. In Conversation, popular behavior researcher and New York Times bestselling people skills author Vanessa Van Edwards delivers a practical, science-backed playbook for transforming how you show up in any situation. Grounded in decades of research and written in clear, engaging language, Conversation gives you a powerful framework for mastering small talk, building instant rapport, and being the most memorable person in the room (in a good way!) You’ll discover how to: Break the ice without being awkward Stop overthinking what to say next and tune in to your conversation partner Pose the 9 power questions that will level up any relationship Change the subject or end a conversation without damaging the relationship Decode people’s personality patterns so you’re never guessing how to respond Be authentically assertive so you come across as both credible and likable without sacrificing what makes you, you If you’re ready to feel grounded instead of anxious, speak with authority without sounding rehearsed, and build relationships that elevate both your career and your personal life — this book will show you how.",
+          "synopsis_short": "AI is changing everything about how…",
+          "synopsis_full": "AI is changing everything about how we work - but the people best positioned to benefit from it aren't the youngest, fastest or most technical. They're the professionals who've already spent years developing judgment, insight, taste and creativity. In The Human Advantage, Stanford professor and LinkedIn Top Voice Jeremy Utley shows mid-career readers how to use AI as a powerful cognitive partner that enhances, rather than replaces, the value of human experience. Drawing on breakthrough research, neuroscience and hundreds of real-world case studies - from National Park rangers to CEOs - Jeremy reveals why people with 10 to 20 years of experience have what he calls an 'unfair advantage'. AI excels at speed, recall and structure, but only humans bring meaning, discernment and context. When paired together, the result is a dramatic expansion of creativity, problem-solving capacity and impact. Practical, optimistic and empowering, The Human Advantage reframes AI as a teammate - assistant, coach, expert and creative collaborator - ready to help readers think more clearly, work more confidently and create more of what matters. Your experience is your superpower, and with AI, it becomes limitless.",
           "source": "nyt",
-          "score": 0.0
+          "score": 0.0074
         }
       ]
     }
