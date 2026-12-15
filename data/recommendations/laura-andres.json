@@ -1,69 +1,76 @@
 {
-  "generated_at": "2026-12-07T21:08:02.067992Z",
+  "generated_at": "2026-12-15T04:12:03.091080Z",
   "categories": [
     {
       "name": "Infantil y juvenil",
       "weight": 0.2,
       "items": [
         {
-          "id": "nyt:9780063573307",
-          "title": "The Secret Santa Setup",
-          "author": "Sarah Hutt",
-          "cover_url": "https://static01.nyt.com/bestsellers/images/9780063573307.jpg",
+          "id": "ol:/works/OL259010W",
+          "title": "Midsummer Nigh S Dreams",
+          "author": "William Shakespeare",
+          "cover_url": "https://covers.openlibrary.org/b/id/7205924-M.jpg",
           "subjects": [
-            "young adult paperback"
+            "drama",
+            "courtship",
+            "plays",
+            "hippolyta (greek mythology)",
+            "theseus (greek mythology)",
+            "juvenile drama",
+            "children's plays, english",
+            "stage history"
           ],
-          "year": 2026,
+          "year": 1600,
           "category": "Infantil y juvenil",
-          "synopsis_short": "Count down to Christmas in 25…",
-          "synopsis_full": "Count down to Christmas in 25 romantic, sealed chapters! Sixteen-year-old Amanda Mathers has big plans for December: Work at the Matcha-Do About Coffee pop up at Post Christmas tree farm, convince her parents to let her travel abroad this summer, and pull off a Secret Santa with her friends. What she doesn’t plan on is Luke Post. He looks hot carrying cut trees, but he gives Amanda the cold shoulder. When she pulls his name in Secret Santa she has no idea what to give him. But getting to know each other may turn out to be all they could ever want for Christmas. Open one sealed chapter each day from December 1 until Christmas! Enemies to Lovers: Luke likes things the way they always have been, and that does not include having Amanda at the farm. But Amanda isn’t going to let Luke’s bad attitude distract her from her goals. Forced Proximity: Simmering tension threatens to bubble over with these two stuck sharing the same small farm stand. Slow Burn: Their romance brews slowly, like cocoa on a cold winter’s night...",
-          "source": "nyt",
-          "score": 0.0065
+          "synopsis_short": "Sin sinopsis disponible.",
+          "synopsis_full": "No hay sinopsis disponible para este libro.",
+          "source": "openlibrary",
+          "score": 1.1582
         },
         {
-          "id": "nyt:9780759555402",
-          "title": "The Inheritance Games",
+          "id": "nyt:9781338565850",
+          "title": "Sobrevivi:  El Naufragio Del Titanic, 1912",
+          "author": "Lauren Tarshis",
+          "cover_url": "https://static01.nyt.com/bestsellers/images/9781338565850.jpg",
+          "subjects": [
+            "children’s & young adult series"
+          ],
+          "year": 2016,
+          "category": "Infantil y juvenil",
+          "synopsis_short": "Youngsters' tales of living through dangerous…",
+          "synopsis_full": "Youngsters' tales of living through dangerous historical events. (Ages 9 to 11)",
+          "source": "nyt",
+          "score": 0.0336
+        },
+        {
+          "id": "nyt:9780316556613",
+          "title": "Naturals",
           "author": "Jennifer Lynn Barnes",
-          "cover_url": "https://static01.nyt.com/bestsellers/images/9780759555402.jpg",
+          "cover_url": "https://static01.nyt.com/bestsellers/images/9780316556613.jpg",
           "subjects": [
             "children’s & young adult series"
           ],
-          "year": 2020,
+          "year": 2021,
           "category": "Infantil y juvenil",
-          "synopsis_short": "Avery Grambs tries to figure out…",
-          "synopsis_full": "Avery Grambs tries to figure out why an inheritance from a stranger was bestowed upon her. (Ages 12 to 18)",
+          "synopsis_short": "Cassie Hobbes joins the Naturals, an…",
+          "synopsis_full": "Cassie Hobbes joins the Naturals, an F.B.I. program for teens with intrinsic crime-solving abilities. (Ages 12 to 17)",
           "source": "nyt",
-          "score": 0.0034
+          "score": 0.0196
         },
         {
-          "id": "nyt:9780316629454",
-          "title": "Crepúsculo",
-          "author": "Stephenie Meyer",
-          "cover_url": "https://static01.nyt.com/bestsellers/images/9780316629454.jpg",
-          "subjects": [
-            "children’s & young adult series"
-          ],
-          "year": 2007,
-          "category": "Infantil y juvenil",
-          "synopsis_short": "Vampires and werewolves and their intrigues…",
-          "synopsis_full": "Vampires and werewolves and their intrigues in high school. (Ages 12 and up)",
-          "source": "nyt",
-          "score": -0.0042
-        },
-        {
-          "id": "nyt:9798217453269",
-          "title": "Wings Of Reverie",
-          "author": "Anna Bright",
-          "cover_url": "https://static01.nyt.com/bestsellers/images/9798217453269.jpg",
+          "id": "nyt:9781665972086",
+          "title": "Rising Thunder",
+          "author": "Neal Shusterman",
+          "cover_url": "https://static01.nyt.com/bestsellers/images/9781665972086.jpg",
           "subjects": [
             "young adult hardcover"
           ],
           "year": 2026,
           "category": "Infantil y juvenil",
-          "synopsis_short": "Periwinkle and Weaver embark on a…",
-          "synopsis_full": "Periwinkle and Weaver embark on a quest to find the magic tools to save the Pixie Dust Tree. (Ages 12 and up)",
+          "synopsis_short": "In this prequel to \"Scythe,\" the…",
+          "synopsis_full": "In this prequel to \"Scythe,\" the complicated origins of the Thunderhead are revealed. (Ages 12 and up)",
           "source": "nyt",
-          "score": -0.0053
+          "score": 0.0106
         }
       ]
     },
@@ -72,64 +79,64 @@
       "weight": 0,
       "items": [
         {
-          "id": "gb:MCryEQAAQBAJ",
-          "title": "Bajamar",
-          "author": "Ibon Martín",
-          "cover_url": "http://books.google.com/books/content?id=MCryEQAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api",
+          "id": "gb:ZArfEQAAQBAJ",
+          "title": "Les ombres de Larkin Lodge",
+          "author": "Sarah Pinborough",
+          "cover_url": "http://books.google.com/books/content?id=ZArfEQAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api",
           "subjects": [
             "fiction"
           ],
           "year": 2026,
           "category": "Drama y literatura general",
-          "synopsis_short": "Vuelve el mejor suspense La nueva…",
-          "synopsis_full": "Vuelve el mejor suspense La nueva novela de Ibon Martin tras el éxito de la serie de la inspectora Cestero. Una idílica villa marinera a orillas del Cantabrico castigada por la especulación inmobiliaria. Una influencer defensora del turismo sostenible muerta en extrañas circunstancias. Demasiados intereses en juego. HAY SECRETOS QUE QUEDAN AL DESCUBIERTO CUANDO BAJA LA MAREA.",
+          "synopsis_short": "« Un roman gothique captivant, riche…",
+          "synopsis_full": "« Un roman gothique captivant, riche en rebondissements et en surprises. La marque de fabrique de Sarah Pinborough! Je suis un grand fan.» Harlan Coben Après un accident qui a failli lui coûter la vie, Emily accepte de déménager avec son mari, Freddie, à Larkin Lodge. Cette splendide demeure située dans les plaines du Dartmoor, en Angleterre, lui permettra peut-être de se rétablir paisiblement de son trauma récent. Cependant, à peine le couple est-il installé qu’Emily perçoit des phénomènes étranges dans la maison: changements de température, bruits de pas, odeurs bizarres, livres qui se déplacent... Alors que son entourage la pense victime d’hallucinations, Emily plonge avec obsession dans le passé de Larkin Lodge. Puis, les événements inquiétants s’accumulent. Son mariage s’érode, et une peur de plus en plus profonde s’installe. Et si les sombres secrets enfermés entre ces murs étaient aussi les siens... ou ceux de Freddie?",
           "source": "googlebooks",
-          "score": 0.3009
+          "score": 0.2636
         },
         {
-          "id": "gb:FFSNEQAAQBAJ",
-          "title": "The Parisian Heist",
-          "author": "Jo Piazza",
-          "cover_url": "http://books.google.com/books/content?id=FFSNEQAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api",
+          "id": "gb:7nrkEQAAQBAJ",
+          "title": "Agujeros llenos de flores",
+          "author": "Pablo Agugliaro",
+          "cover_url": "http://books.google.com/books/content?id=7nrkEQAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api",
           "subjects": [
             "fiction"
           ],
           "year": 2026,
           "category": "Drama y literatura general",
-          "synopsis_short": "From the bestselling author of The…",
-          "synopsis_full": "From the bestselling author of The Sicilian Inheritance and Everyone Is Lying to You comes a propulsive dual-timeline mystery drenched in art-world intrigue and brimming with family secrets, betrayal, and the intoxicating lure of power. Emma, a struggling American artist in Paris, thought she had left her dreams behind when she took a job cleaning for the city’s wealthy elite. Then she meets Stella Swanson, the widow of one of the most notorious art dealers in the business. The Swansons move in a world where billionaires, oligarchs, and heads of state pay fortunes for masterpieces. Drawn in by their dazzling wealth and the pull of a dangerously charming grandson, Emma becomes both a player and a pawn in a family battle to protect their empire and conceal its crimes. In the late 1800s, the young widow Jo van Gogh inherits hundreds of paintings from her brother-in-law Vincent that the art world deems worthless. Determined to prove their genius, and to secure a future for herself and her young son, she becomes consumed by Vincent’s legacy. As her devotion deepens, a vanished painting and a thwarted love affair leave her unsure who she can trust and how much of herself she’s willing to lose in the process. From glittering auction houses to the idyllic canals of Amsterdam and the grand museums of Paris, the lives of these two women converge as Emma uncovers the Swanson family’s darkest secrets and agrees to mastermind a daring heist inside the Musée d’Orsay. The stakes have never been higher, and these women refuse to be written out of history, no matter the cost.",
+          "synopsis_short": "En Agujeros llenos de flores, la…",
+          "synopsis_full": "En Agujeros llenos de flores, la belleza y el horror no son fuerzas opuestas, sino la misma materia vista bajo distinta luz. A través de siete relatos inquietantes, este libro desgarra la superficie de lo cotidiano para revelar la podredumbre y el misterio que laten justo por debajo. Con una prosa hipnótica y profundamente visual, se despliega un universo esotérico donde las pérdidas, los vacíos y la culpa toman formas inesperadas, invitando al lector a adentrarse en territorios incómodos sin revelar nunca del todo sus secretos. Aquí, los monstruos no usan disfraces; se esconden en la humedad de un patio de verano, en el silencio de un monoambiente o en la asfixia de un recuerdo. Una antología feroz que nos recuerda que el verdadero terror no viene de afuera, sino que siempre respira muy cerca nuestro.",
           "source": "googlebooks",
-          "score": 0.2267
+          "score": 0.2622
         },
         {
-          "id": "gb:Mei1EQAAQBAJ",
-          "title": "Mestra",
-          "author": "Madeline Miller",
-          "cover_url": "http://books.google.com/books/content?id=Mei1EQAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api",
+          "id": "gb:NUwZEgAAQBAJ",
+          "title": "La catedral de los muertos",
+          "author": "Carlos Luna",
+          "cover_url": "http://books.google.com/books/content?id=NUwZEgAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api",
           "subjects": [
             "fiction"
           ],
           "year": 2026,
           "category": "Drama y literatura general",
-          "synopsis_short": "A brilliant new short story from…",
-          "synopsis_full": "A brilliant new short story from the #1 New York Times bestselling author Madeline Miller—her first new work of fiction since the publication of Circe—that vibrantly reimagines the powerful and forgotten myth of Mestra. A cursed father, a gifted daughter Mestra, daughter of the King of Thessaly, is granted a unique gift by Poseidon: The ability to transform herself into any being she can imagine. Her father, on the other hand, is cursed. As punishment for disrespecting the goddess Demeter, he is in possession of an unnatural, insatiable hunger. Devoted Mestra suggests using her new gift to help her father. But if his hunger is bottomless, how much will he take from her? Soon she must decide: Will she keep helping her father survive or finally break free? A jewel-like tale of human fallibility, and her first new work of fiction since the publication of Circe, Mestra confirms Madeline Miller as our high priestess of mythology.",
+          "synopsis_short": "NUEVE CÍRCULOS. NUEVE CRÍMENES. UN LIBRO…",
+          "synopsis_full": "NUEVE CÍRCULOS. NUEVE CRÍMENES. UN LIBRO MALDITO QUE JAMÁS DEBIÓ ABRIRSE. «Un thriller histórico sobrecogedor. Los lectores no podrán huir.» Marcos Chicot Lo que empezó en 1497, alguien pretende terminarlo hoy. 1497. Mientras la peste devora Toledo y la Inquisición acecha entre las sombras, una cadena de muertes siembra el terror en sus calles. Cuando el escribano fray Martín de Lucena halla un manuscrito prohibido que parece guardar relación con los crímenes, se ve arrastrado a un misterio que amenaza con desvelar un siniestro programa de castigo. 2023. El inspector Aurelio Vargas se enfrenta a una escalofriante escena del crimen en la Catedral Primada: un hombre pende de los barrotes de una capilla, en posición de crucifixión, con el rostro oculto tras una máscara y una inscripción latina grabada en el pecho. La llegada de Nadia, una joven historiadora, abre una inquietante vía de investigación que conduce a los secretos mejor guardados del cabildo. Mientras pasado y presente se cierran como una trampa, deberán impedir que una profecía olvidada reclame su última víctima. «Una prosa cuidada y una trama a dos bandas, hilvanada con maestría.» José Ramón Gómez Cabezas, director del festival Mancha Negra «Una intriga donde el ritualismo de Seven se cruza con la erudición sangrienta de El nombre de la rosa.» Sergio Vera Valencia, director de Las Casas Ahorcadas «Nunca un viaje al siglo XV fue tan apasionante.» Chema Contreras, Cadena SER Madrid Sur «Lo mejor de la novela histórica y del thriller se reúne en esta trama oscura y adictiva.» Begoña Alonso, Elle «Después de leerla, el tintineo de un cascabel te helará la sangre.» Arturo, Santos Ochoa«Una novela apasionante en el incomparable escenario de Toledo.» Clara Venin, Librería Buena Vista «Una novela oscura, repleta de secretos y enigmas que te harán estremecer.» Onintza Mendizábal, Librería Elkar «Una inquietante carrera contrarreloj para impedir que el eco del pasado vuelva para reclamar su final.» El Gnomo de Amelie",
           "source": "googlebooks",
-          "score": 0.2252
+          "score": 0.2473
         },
         {
-          "id": "gb:WPEQEgAAQBAJ",
-          "title": "Celestial Royal Awakening",
-          "author": "Jennings S.G",
-          "cover_url": "http://books.google.com/books/content?id=WPEQEgAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api",
+          "id": "gb:HtgNEgAAQBAJ",
+          "title": "L'Impératrice remariée, T.1",
+          "author": "Alphatart",
+          "cover_url": "http://books.google.com/books/content?id=HtgNEgAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api",
           "subjects": [
             "fiction"
           ],
           "year": 2026,
           "category": "Drama y literatura general",
-          "synopsis_short": "He was never meant to remember.…",
-          "synopsis_full": "He was never meant to remember. Stephen DeThomas has spent his life learning how to survive. Raised in foster care after a mysterious explosion claims his mother, Stephen grows up with little more than a strange pendant, unexplained visions, and questions no one can answer. But beneath the quiet, guarded teenager is a mind capable of seeing patterns others cannot—and a destiny that has been waiting for him since birth. On his sixteenth birthday, everything changes. A powerful surge awakens something buried within Stephen, sending a signal across Earth and revealing that his existence is connected to a forgotten celestial bloodline. Suddenly, strangers begin searching for him, ancient forces begin to stir, and the people closest to him are drawn into a conflict that began generations before he was born. With his chosen brother La'Morse, the brilliant strategist TyWana, and a group of mysterious heirs tied to the same lost legacy, Stephen must uncover the truth behind the pendant, the visions, and the civilization that vanished from history. But the Voidox are coming. And they don't want Stephen to discover who he is. They want him erased. As the boundaries between his life on Earth and the lost world of Lumina begin to disappear, Stephen faces the ultimate question: Can he become the king he was destined to be without losing the boy who fought so hard to survive? Celestial Royal Awakening is a story of identity, chosen family, survival, ancient power, and the courage to reclaim a legacy that the universe itself refused to forget.",
+          "synopsis_short": "« J'ACCEPTE LE DIVORCE. ET JE…",
+          "synopsis_full": "« J'ACCEPTE LE DIVORCE. ET JE SOLLICITE L'AUTORISATION DE ME REMARIER. » Lorsque son époux, l’empereur, élève une belle inconnue au rang de concubine officielle et que cette dernière commence à menacer sa position, Navier s’efforce de rester de marbre. Car une impératrice ne pleure pas. Une impératrice ne pleure jamais. Cette leçon lui a été mille fois répétée depuis qu’elle a été promise à l’héritier du trône, alors qu’elle n’était qu’une enfant. Navier doit incarner la souveraine idéale : intelligente, gracieuse, bienveillante… Au sein de cette haute société qui se délecte du scandale, elle ne peut s’autoriser le moindre faux pas. Tandis qu’elle lutte pour conserver sa couronne aussi bien que sa dignité, seules les missives d’un mystérieux correspondant lui permettent de respirer. Pourtant, au palais, chacun a ses propres objectifs. Et si Navier se méfie des rumeurs, des trahisons et des secrets, elle ignore qu’elle trouvera, niché dans ces lettres, quelque chose de plus dangereux que n’importe quel coup de couteau : le véritable amour. Une touche de magie, une romance slow-burn délicieuse et une valse de rebondissements : découvrez la saga à l'origine du webtoon culte et du K-drama ! Traduit du coréen par Aline Dikmedjian et Laïla Sarah Kezzi Avec des illustrations de Chirun",
           "source": "googlebooks",
-          "score": 0.2246
+          "score": 0.2431
         }
       ]
     },
@@ -138,64 +145,64 @@
       "weight": 0,
       "items": [
         {
-          "id": "nyt:9781492646310",
-          "title": "How To Catch An Elf",
-          "author": "Adam Wallace",
-          "cover_url": "https://static01.nyt.com/bestsellers/images/9781492646310.jpg",
+          "id": "nyt:9781464226786",
+          "title": "The Snow Thief",
+          "author": "Alice Hemming",
+          "cover_url": "https://static01.nyt.com/bestsellers/images/9781464226786.jpg",
           "subjects": [
             "children’s picture books"
           ],
-          "year": 2016,
+          "year": 2024,
           "category": "Otros",
-          "synopsis_short": "A tiny narrator dodges traps while…",
-          "synopsis_full": "A tiny narrator dodges traps while making the Christmas rounds. (Ages 3 to 6)",
+          "synopsis_short": "Squirrel experiences his first snowfall. (Ages…",
+          "synopsis_full": "Squirrel experiences his first snowfall. (Ages 4 to 8)",
           "source": "nyt",
-          "score": 0.0233
+          "score": 0.0145
         },
         {
-          "id": "nyt:9781974766703",
-          "title": "One Piece, Vol. 113",
-          "author": "Eiichiro Oda",
-          "cover_url": "https://static01.nyt.com/bestsellers/images/9781974766703.jpg",
+          "id": "nyt:9781728236209",
+          "title": "How To Catch A Snowman",
+          "author": "Adam Wallace",
+          "cover_url": "https://static01.nyt.com/bestsellers/images/9781728236209.jpg",
           "subjects": [
-            "graphic books and manga"
+            "children’s picture books"
           ],
-          "year": 2026,
+          "year": 2020,
           "category": "Otros",
-          "synopsis_short": "Monkey D. Luffy and his crew…",
-          "synopsis_full": "Monkey D. Luffy and his crew battle the Holy Knights of the World Government, who use an unusual power on the children of the giants.",
+          "synopsis_short": "Kids build a snowman that comes…",
+          "synopsis_full": "Kids build a snowman that comes to life! (Ages 4 to 10)",
           "source": "nyt",
-          "score": 0.0144
+          "score": 0.0116
         },
         {
-          "id": "nyt:9781419773211",
-          "title": "The Web Of War",
-          "author": "Nathan Hale",
-          "cover_url": "https://static01.nyt.com/bestsellers/images/9781419773211.jpg",
-          "subjects": [
-            "graphic books and manga"
-          ],
-          "year": 2026,
-          "category": "Otros",
-          "synopsis_short": "The 14th book in the Hazardous…",
-          "synopsis_full": "The 14th book in the Hazardous Tales series. Turning points in World War II, such as the operation known as D-Day, are told in this graphic novel.",
-          "source": "nyt",
-          "score": 0.0117
-        },
-        {
-          "id": "nyt:9798318604539",
-          "title": "The Human Advantage",
-          "author": "Jeremy Utley",
-          "cover_url": "https://static01.nyt.com/bestsellers/images/9798318604539.jpg",
+          "id": "nyt:9781400257591",
+          "title": "Equal To The Task",
+          "author": "Kenneth I. Chenault",
+          "cover_url": "https://static01.nyt.com/bestsellers/images/9781400257591.jpg",
           "subjects": [
             "business"
           ],
           "year": 2026,
           "category": "Otros",
-          "synopsis_short": "AI is changing everything about how…",
-          "synopsis_full": "AI is changing everything about how we work - but the people best positioned to benefit from it aren't the youngest, fastest or most technical. They're the professionals who've already spent years developing judgment, insight, taste and creativity. In The Human Advantage, Stanford professor and LinkedIn Top Voice Jeremy Utley shows mid-career readers how to use AI as a powerful cognitive partner that enhances, rather than replaces, the value of human experience. Drawing on breakthrough research, neuroscience and hundreds of real-world case studies - from National Park rangers to CEOs - Jeremy reveals why people with 10 to 20 years of experience have what he calls an 'unfair advantage'. AI excels at speed, recall and structure, but only humans bring meaning, discernment and context. When paired together, the result is a dramatic expansion of creativity, problem-solving capacity and impact. Practical, optimistic and empowering, The Human Advantage reframes AI as a teammate - assistant, coach, expert and creative collaborator - ready to help readers think more clearly, work more confidently and create more of what matters. Your experience is your superpower, and with AI, it becomes limitless.",
+          "synopsis_short": "For the first time ever, one…",
+          "synopsis_full": "For the first time ever, one of the world's most iconic business leaders shares the story of his remarkable life and career. Ken Chenault has lived his life at the confluence of the historical forces that have shaped modern America, keenly aware of both the burdens of its past and the dynamic potential of its future. Born in 1951, when segregation was still inscribed in the laws of the land, he ascended to the peak of corporate America over the course of the next fifty years. In his thoughtful and wide-ranging memoir, Chenault reflects on his personal journey, the mentors who shaped him, and his lifelong quest to realize his own potential and make a meaningful difference in people's lives. Equal to the Task is a classic American story for our times. After joining American Express, Chenault steadily worked his way up to the very top. He led the company for almost two decades, driving market-leading innovations, before stepping down and making another surprising life choice. Eschewing the more traditional roles for former CEOs, he joined a dynamic venture capital firm, seeking to help build enduring companies that leverage technology for both profit and purpose. Over the past years, he has continued to be a steady voice of moral clarity in the public and private sectors. \"In these pages, I share how I managed the opportunities and challenges encountered over the course of my life and career. In doing so, I hope to convey the values I hold most dear. Values passed down to me by my ancestors, my parents, my teachers, my heroes, and my mentors. These values have guided me throughout my journey, and I consider them pivotal to meeting these extraordinary times as my country wrestles with its own identity, its future, and its role in the 21st century.\"",
           "source": "nyt",
-          "score": 0.0074
+          "score": 0.0093
+        },
+        {
+          "id": "nyt:9798217356133",
+          "title": "The Law Of The Sublime",
+          "author": "Robert Greene",
+          "cover_url": "https://static01.nyt.com/bestsellers/images/9798217356133.jpg",
+          "subjects": [
+            "audio advice, how-to & misc"
+          ],
+          "year": 2026,
+          "category": "Otros",
+          "synopsis_short": "Read by the author. 27 hours,…",
+          "synopsis_full": "Read by the author. 27 hours, 14 minutes unabridged.",
+          "source": "nyt",
+          "score": 0.0085
         }
       ]
     }

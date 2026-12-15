@@ -1,24 +1,69 @@
 {
-  "generated_at": "2026-12-07T21:08:25.190422Z",
+  "generated_at": "2026-12-15T04:12:31.325169Z",
   "categories": [
     {
       "name": "Infantil y juvenil",
       "weight": 0.2,
       "items": [
         {
-          "id": "nyt:9798217308156",
-          "title": "The Unordinary Book Of Ideas",
-          "author": "Half-Asleep Chris",
-          "cover_url": "https://static01.nyt.com/bestsellers/images/9798217308156.jpg",
+          "id": "nyt:9780316581714",
+          "title": "The Inheritance Games",
+          "author": "Jennifer Lynn Barnes",
+          "cover_url": "https://static01.nyt.com/bestsellers/images/9780316581714.jpg",
+          "subjects": [
+            "children’s & young adult series"
+          ],
+          "year": 2020,
+          "category": "Infantil y juvenil",
+          "synopsis_short": "Avery Grambs tries to figure out…",
+          "synopsis_full": "Avery Grambs tries to figure out why an inheritance from a stranger was bestowed upon her. (Ages 12 to 18)",
+          "source": "nyt",
+          "score": 0.0042
+        },
+        {
+          "id": "nyt:9781665988384",
+          "title": "Dork Diaries",
+          "author": "Rachel Renée Russell",
+          "cover_url": "https://static01.nyt.com/bestsellers/images/9781665988384.jpg",
+          "subjects": [
+            "children’s & young adult series"
+          ],
+          "year": 2011,
+          "category": "Infantil y juvenil",
+          "synopsis_short": "Nikki Maxwell navigates the halls of…",
+          "synopsis_full": "Nikki Maxwell navigates the halls of middle school. (Ages 9 to 13)",
+          "source": "nyt",
+          "score": 0.0003
+        },
+        {
+          "id": "nyt:9781250359902",
+          "title": "My Unfamiliar",
+          "author": "Mara Rutherford",
+          "cover_url": "https://static01.nyt.com/bestsellers/images/9781250359902.jpg",
           "subjects": [
             "young adult hardcover"
           ],
           "year": 2026,
           "category": "Infantil y juvenil",
-          "synopsis_short": "Fifty-plus arts and crafts projects that…",
-          "synopsis_full": "Fifty-plus arts and crafts projects that can be made from everyday materials. (Ages 12 and up)",
+          "synopsis_short": "A mage named Bastian Triplehorn gets…",
+          "synopsis_full": "A mage named Bastian Triplehorn gets more than he bargains for when he confers with a female matchmaker for familiars. (Ages 13 to 18)",
           "source": "nyt",
-          "score": -0.0262
+          "score": 0.0
+        },
+        {
+          "id": "nyt:9780316587266",
+          "title": "Crepúsculo",
+          "author": "Stephenie Meyer",
+          "cover_url": "https://static01.nyt.com/bestsellers/images/9780316587266.jpg",
+          "subjects": [
+            "children’s & young adult series"
+          ],
+          "year": 2007,
+          "category": "Infantil y juvenil",
+          "synopsis_short": "Vampires and werewolves and their intrigues…",
+          "synopsis_full": "Vampires and werewolves and their intrigues in high school. (Ages 12 and up)",
+          "source": "nyt",
+          "score": -0.0028
         }
       ]
     },
@@ -27,130 +72,130 @@
       "weight": 0,
       "items": [
         {
-          "id": "gb:_8XyEQAAQBAJ",
-          "title": "Saint of Silence",
-          "author": "Heba Al-Wasity",
-          "cover_url": "http://books.google.com/books/content?id=_8XyEQAAQBAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api",
+          "id": "gb:4dMrEgAAQBAJ",
+          "title": "Smokeshow",
+          "author": "Catriona Stewart",
+          "cover_url": "http://books.google.com/books/content?id=4dMrEgAAQBAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api",
           "subjects": [
             "fiction"
           ],
           "year": 2027,
           "category": "Drama y literatura general",
-          "synopsis_short": "Sin sinopsis disponible.",
-          "synopsis_full": "No hay sinopsis disponible para este libro.",
+          "synopsis_short": "Rich men can’t help but want…",
+          "synopsis_full": "Rich men can’t help but want Rory Campbell. She’s charming, obliging, and obscenely beautiful. But if she seems too good to be true, that’s because she is. Rory Campbell is on a date with a man she actually likes. Nolan is charming, kind, and devastatingly earnest—a rare combination in her line of work. She’s more used to men like the Silicon Valley billionaires who openly ogle her breasts as they monologue about tech. Like Murphy, her ethically non-monogamous boyfriend who cares more about the plight of the working class than he does their relationship. Or like her father, who’s serving prison time for murdering her mother. Rory's used to the men in her life being scummy at best and scary at worst—really, she can only rely on her stepmom, Suze, a true crime obsessive who took her in and never let go. But well-meaning corporate executive Nolan is refreshingly normal—maybe even trustworthy. That would make one of them: her name isn’t Rory, it’s Paula. And he’s not just a date—he’s a target. Years earlier, Murphy brought Paula onboard The Project: a covert network of activists hellbent on taking down corrupt capitalists through targeted espionage. Paula’s job: infiltrate, extract, disappear. She’s done it dozens of times before, but this time, nothing is going to plan. The Project goes quiet and Paula is left improvising in a city she barely knows, killing time with the man she’s supposed to be killing. But as Nolan’s nefarious employer closes in, Paula begins to suspect that she may be a pawn in a much larger game than she realized. She’s given Nolan no reason to trust her, but finds herself hoping he will anyway, in this cat-and-mouse game where falling for the wrong person could be the most dangerous move of all.",
           "source": "googlebooks",
-          "score": 1.6794
+          "score": 1.62
         },
         {
-          "id": "gb:PiycEQAAQBAJ",
-          "title": "Nautilus",
-          "author": "Nick Croydon",
-          "cover_url": "http://books.google.com/books/content?id=PiycEQAAQBAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api",
+          "id": "gb:7LzUEQAAQBAJ",
+          "title": "Harlequin Intrigue January 2027 - Box Set 1 of 2",
+          "author": "Delores Fossen, Joanne Rock, Amanda Stevens",
+          "cover_url": "http://books.google.com/books/content?id=7LzUEQAAQBAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api",
           "subjects": [
             "fiction"
-          ],
-          "year": 2027,
-          "category": "Drama y literatura general",
-          "synopsis_short": "The second novel from the author…",
-          "synopsis_full": "The second novel from the author of gripping historical thriller, The Turing Protocol. Nautilus is a machine with the astonishing power to send messages eight weeks back in time. Its users must follow a set of protocols established by its inventor, Alan Turing, including that it can only be used by a descendant of his family, and only to avert global disasters. But what would happen if it fell into the wrong hands? The machine is in the custody of Turing’s granddaughter, Annabelle, but she’s unaware that her husband, Edward, is plotting to use it for his own personal gain. And Edward isn’t the only one with designs on the machine. Other rogue operators want to harness its abilities, and they have even bigger targets in their sights: they want to use it for power, manipulation and even to bring down nations. Will the machine’s capacity for good outweigh its potential for catastrophic harm? In this follow-up to the bestselling The Turing Protocol, the fate of Nautilus – and of the whole world – is on a knife’s edge. PRAISE FOR THE TURING PROTOCOL: ‘An incredible debut’ DON WINSLOW, New York Times bestselling author of The Cartel ‘The Time Machine meets The Da Vinci Code’ CHRIS HAMMER, internationally bestselling author of Scrublands ‘A smart, gripping thriller with an amazing big idea behind it. I loved it’ T.J. NEWMAN, internationally bestselling author of Falling ‘A fascinating alternative history with an intriguing “what if” at its core’ DERVLA McTIERNAN, internationally bestselling author of What Happened to Nina? ‘A ripping tale of past-careens-into-present fiction. Urgent morse code message to my past self: READ THE TURING PROTOCOL NOW’ TRENT DALTON, internationally bestselling author of Boy Swallows Universe A Simon & Schuster eBook. Simon & Schuster has a great book for every reader.",
-          "source": "googlebooks",
-          "score": 1.6322
-        },
-        {
-          "id": "nyt:9781464227332",
-          "title": "The Intruder",
-          "author": "Freida McFadden",
-          "cover_url": "https://static01.nyt.com/bestsellers/images/9781464227332.jpg",
-          "subjects": [
-            "paperback trade fiction"
-          ],
-          "year": 2025,
-          "category": "Drama y literatura general",
-          "synopsis_short": "During a rough storm, Casey puts…",
-          "synopsis_full": "During a rough storm, Casey puts herself in danger when she lets a girl, who is covered in blood, into her cabin.",
-          "source": "nyt",
-          "score": 0.0629
-        },
-        {
-          "id": "nyt:9781668656051",
-          "title": "The Hollow",
-          "author": "Michael Connelly",
-          "cover_url": "https://static01.nyt.com/bestsellers/images/9781668656051.jpg",
-          "subjects": [
-            "audio fiction"
           ],
           "year": 2026,
           "category": "Drama y literatura general",
-          "synopsis_short": "The 21st book in the Harry…",
-          "synopsis_full": "The 21st book in the Harry Bosch series. Bosch investigates the facility where he was a ward of the state in his youth. Read by Titus Welliver and Cameron Monaghan. 8 hours, 36 minutes unabridged.",
+          "synopsis_short": "Coming soon! Harlequin Intrigue January 2027…",
+          "synopsis_full": "Coming soon! Harlequin Intrigue January 2027 - Box Set 1 of 2 by Delores Fossen\\Joanne Rock\\Amanda Stevens will be available Dec 29, 2026.",
+          "source": "googlebooks",
+          "score": 1.6145
+        },
+        {
+          "id": "nyt:9781662545634",
+          "title": "Peculiar Stars",
+          "author": "Rebecca Yarros",
+          "cover_url": "https://static01.nyt.com/bestsellers/images/9781662545634.jpg",
+          "subjects": [
+            "hardcover fiction"
+          ],
+          "year": 2026,
+          "category": "Drama y literatura general",
+          "synopsis_short": "After a tragedy during a storm,…",
+          "synopsis_full": "After a tragedy during a storm, Callista is stranded on an island, where she develops a relationship with her fiancé’s cousin.",
           "source": "nyt",
-          "score": 0.0441
+          "score": 0.0497
+        },
+        {
+          "id": "nyt:9798217192199",
+          "title": "Dungeon Crawler Carl",
+          "author": "Matt Dinniman",
+          "cover_url": "https://static01.nyt.com/bestsellers/images/9798217192199.jpg",
+          "subjects": [
+            "hardcover fiction"
+          ],
+          "year": 2025,
+          "category": "Drama y literatura general",
+          "synopsis_short": "A Coast Guard vet named Carl…",
+          "synopsis_full": "A Coast Guard vet named Carl and his ex-girlfriend’s cat, Princess Donut, are trapped in a fantasy dungeon.",
+          "source": "nyt",
+          "score": 0.0466
         }
       ]
     },
     {
-      "name": "No ficción",
+      "name": "Otros",
       "weight": 0,
       "items": [
         {
-          "id": "nyt:9780307279286",
-          "title": "Say Nothing",
-          "author": "Patrick Radden Keefe",
-          "cover_url": "https://static01.nyt.com/bestsellers/images/9780307279286.jpg",
+          "id": "nyt:9780063449572",
+          "title": "Renegades: The Broken City",
+          "author": "Erin Hunter",
+          "cover_url": "https://static01.nyt.com/bestsellers/images/9780063449572.jpg",
           "subjects": [
-            "paperback nonfiction"
-          ],
-          "year": 2018,
-          "category": "No ficción",
-          "synopsis_short": "A look at the conflict in…",
-          "synopsis_full": "A look at the conflict in Northern Ireland known as the Troubles; the basis of the TV series.",
-          "source": "nyt",
-          "score": 0.0205
-        },
-        {
-          "id": "nyt:9780062879936",
-          "title": "The Mosquito Bowl",
-          "author": "Buzz Bissinger",
-          "cover_url": "https://static01.nyt.com/bestsellers/images/9780062879936.jpg",
-          "subjects": [
-            "paperback nonfiction"
-          ],
-          "year": 2022,
-          "category": "No ficción",
-          "synopsis_short": "The Pulitzer Prize-winning journalist depicts the…",
-          "synopsis_full": "The Pulitzer Prize-winning journalist depicts the service of college football players who served in the Marines during World War II.",
-          "source": "nyt",
-          "score": 0.0191
-        },
-        {
-          "id": "nyt:9781668656358",
-          "title": "Promise Me, America",
-          "author": "Joe Biden",
-          "cover_url": "https://static01.nyt.com/bestsellers/images/9781668656358.jpg",
-          "subjects": [
-            "audio nonfiction"
+            "middle grade paperback"
           ],
           "year": 2026,
-          "category": "No ficción",
-          "synopsis_short": "In his presidential memoir, Biden evaluates…",
-          "synopsis_full": "In his presidential memoir, Biden evaluates how he dealt with difficulties he encountered while serving in the White House. Read by Will Damron. 15 hours, 34 minutes unabridged.",
+          "category": "Otros",
+          "synopsis_short": "Willow and Luna have been drawn…",
+          "synopsis_full": "Willow and Luna have been drawn to different paths, but must put their differences aside and work together for a common cause in Renegades book 2",
           "source": "nyt",
-          "score": 0.0122
+          "score": 0.008
         },
         {
-          "id": "nyt:9781668276884",
-          "title": "Look At Me",
-          "author": "Dustin Hoffman and Ariel Levy",
-          "cover_url": "https://static01.nyt.com/bestsellers/images/9781668276884.jpg",
+          "id": "nyt:9781536255058",
+          "title": "Dasher",
+          "author": "Matt Tavares",
+          "cover_url": "https://static01.nyt.com/bestsellers/images/9781536255058.jpg",
           "subjects": [
-            "hardcover nonfiction"
+            "children’s picture books"
+          ],
+          "year": 2023,
+          "category": "Otros",
+          "synopsis_short": "The origin story of Dasher, the…",
+          "synopsis_full": "The origin story of Dasher, the first of Santa's flying reindeer. (Ages 4 to 8)",
+          "source": "nyt",
+          "score": 0.0076
+        },
+        {
+          "id": "nyt:9781546199359",
+          "title": "A Sprinkle In Time",
+          "author": "Dav Pilkey",
+          "cover_url": "https://static01.nyt.com/bestsellers/images/9781546199359.jpg",
+          "subjects": [
+            "graphic books and manga"
           ],
           "year": 2026,
-          "category": "No ficción",
-          "synopsis_short": "The Academy Award-winning actor recounts his…",
-          "synopsis_full": "The Academy Award-winning actor recounts his career in film and theater across six decades.",
+          "category": "Otros",
+          "synopsis_short": "The 15th book in the Dog…",
+          "synopsis_full": "The 15th book in the Dog Man series. The villain Grampa, the Space Cuties and Professor Puddin’ Pop make some mischief and mayhem involving time and space.",
           "source": "nyt",
-          "score": 0.0002
+          "score": 0.002
+        },
+        {
+          "id": "nyt:9781546129950",
+          "title": "Christmas At Hogwarts",
+          "author": "J.K. Rowling",
+          "cover_url": "https://static01.nyt.com/bestsellers/images/9781546129950.jpg",
+          "subjects": [
+            "children’s picture books"
+          ],
+          "year": 2024,
+          "category": "Otros",
+          "synopsis_short": "Harry Potter celebrates his first Christmas…",
+          "synopsis_full": "Harry Potter celebrates his first Christmas at Hogwarts. (Ages 6 and up)",
+          "source": "nyt",
+          "score": 0.0009
         }
       ]
     }
